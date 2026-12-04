@@ -1,0 +1,2110 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="doc-title">香港臨床催眠培訓學院 | 250 小時臨床催眠治療師文憑課程</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    :root {
+      --primary-navy: #0F1E36;
+      --primary-navy-hover: #1A3156;
+      --accent-gold: #C9A050;
+      --accent-gold-hover: #B48938;
+      --surface-bg: #F8F9FA;
+      --font-scale: 1;
+    }
+
+    html {
+      font-size: calc(16px * var(--font-scale));
+    }
+
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      background-color: var(--surface-bg);
+      color: #1E293B;
+    }
+
+    .font-serif-tc {
+      font-family: 'Noto Serif TC', serif;
+    }
+
+    .bg-navy { background-color: var(--primary-navy); }
+    .bg-navy-hover:hover { background-color: var(--primary-navy-hover); }
+    .text-navy { color: var(--primary-navy); }
+    .border-navy { border-color: var(--primary-navy); }
+
+    .bg-gold { background-color: var(--accent-gold); }
+    .hover\:bg-gold-dark:hover { background-color: var(--accent-gold-hover); }
+    .text-gold { color: var(--accent-gold); }
+    .border-gold { border-color: var(--accent-gold); }
+
+    /* Admin quick-edit highlight when authenticated */
+    body.admin-authenticated [data-quick-section]:hover {
+      outline: 2px dashed rgba(201, 160, 80, 0.75);
+      outline-offset: 4px;
+      border-radius: 12px;
+    }
+
+    .quick-edit-pill {
+      display: none;
+    }
+
+    body.admin-authenticated .quick-edit-pill {
+      display: inline-flex;
+    }
+
+    /* Custom scrollbar for backend panel */
+    .admin-scroll::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    .admin-scroll::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 999px;
+    }
+    .admin-scroll::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-200 selection:text-slate-900">
+
+  <!-- =====================================================================
+       PUBLIC WEBSITE SHELL (Dynamic content rendered from state.siteData)
+       ===================================================================== -->
+  <div id="public-site">
+
+    <!-- 1. TOP NAVIGATION BAR -->
+    <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20 gap-3">
+          <!-- Brand Logo & Name -->
+          <div class="flex items-center gap-3 min-w-0">
+            <img id="pub-logo" src="" alt="學院標誌" class="w-12 h-12 rounded-xl object-cover border border-amber-400/50 shadow-sm flex-shrink-0 bg-navy">
+            <div class="min-w-0">
+              <div id="pub-brand-name" class="font-serif-tc font-bold text-base sm:text-xl text-navy truncate"></div>
+              <div id="pub-brand-sub" class="text-[11px] sm:text-xs text-slate-500 tracking-wider uppercase truncate"></div>
+            </div>
+          </div>
+
+          <!-- Dynamic Nav Menu -->
+          <nav id="pub-nav-list" class="hidden xl:flex items-center gap-5 text-sm font-medium text-slate-700"></nav>
+
+          <!-- Right Actions -->
+          <div class="flex items-center gap-2 flex-shrink-0">
+            <a id="pub-nav-cta" href="#booking" class="bg-navy bg-navy-hover text-white text-xs sm:text-sm font-semibold px-3.5 sm:px-4 py-2.5 rounded-xl shadow-md transition flex items-center gap-2 border border-amber-400/30">
+              <i class="fa-regular fa-calendar-check text-gold"></i>
+              <span id="pub-nav-cta-label"></span>
+            </a>
+
+            <button type="button" onclick="handleAdminFabClick()" class="bg-slate-900 hover:bg-slate-800 text-amber-300 border border-amber-400/50 text-xs font-bold px-3 py-2.5 rounded-xl shadow-sm transition flex items-center gap-1.5">
+              <i class="fa-solid fa-user-shield"></i>
+              <span id="header-admin-label" class="hidden sm:inline">後台管理登入</span>
+            </button>
+
+            <button type="button" onclick="toggleMobileMenu()" class="xl:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100" aria-label="開啟選單">
+              <i class="fa-solid fa-bars text-lg"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Nav Drawer -->
+      <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-4 space-y-1 shadow-lg"></div>
+    </header>
+
+    <!-- 2. HERO BANNER SECTION -->
+    <section id="hero" data-quick-section="brand" class="relative bg-navy text-white overflow-hidden">
+      <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#C9A050 1px, transparent 1px); background-size: 28px 28px;"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-amber-500/10 blur-3xl pointer-events-none"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex items-center gap-2 bg-white/10 border border-amber-400/40 rounded-full px-4 py-1.5 text-xs sm:text-sm text-amber-300 font-medium">
+                <i class="fa-solid fa-award text-gold"></i>
+                <span id="pub-hero-badge"></span>
+              </div>
+              <button type="button" onclick="openAdminAtTab('brand')" class="quick-edit-pill bg-amber-500 text-slate-950 text-xs font-bold px-2.5 py-1 rounded-full items-center gap-1 shadow">
+                <i class="fa-solid fa-sliders"></i> 編輯此區
+              </button>
+            </div>
+
+            <h1 id="pub-hero-title" class="font-serif-tc text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight tracking-tight text-white"></h1>
+            <p id="pub-hero-subtitle" class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl"></p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a id="pub-hero-cta-primary" href="#booking" class="bg-gold hover:bg-gold-dark text-slate-950 font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-amber-500/20 transition flex items-center gap-2 text-sm sm:text-base">
+                <span id="pub-hero-cta-primary-text"></span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a id="pub-hero-cta-secondary" href="#curriculum" class="bg-white/10 hover:bg-white/15 text-white border border-white/25 font-medium px-6 py-3.5 rounded-xl transition flex items-center gap-2 text-sm sm:text-base">
+                <i class="fa-solid fa-book-open text-gold"></i>
+                <span id="pub-hero-cta-secondary-text"></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="relative rounded-2xl p-2 bg-gradient-to-br from-amber-400/40 via-white/10 to-transparent shadow-2xl">
+              <div class="rounded-xl overflow-hidden aspect-[4/3] bg-slate-800">
+                <img id="pub-hero-image" src="" alt="臨床催眠治療與實戰教學" class="w-full h-full object-cover">
+              </div>
+              <div class="mt-3 sm:mt-0 sm:absolute sm:-bottom-5 sm:-left-5 bg-white text-slate-900 p-4 rounded-xl shadow-xl border border-amber-200 max-w-xs">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-amber-100 text-amber-800 flex items-center justify-center flex-shrink-0 font-bold">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <div>
+                    <div id="pub-hero-card-title" class="font-bold text-sm text-navy"></div>
+                    <div id="pub-hero-card-sub" class="text-xs text-slate-500"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Key Metrics Grid -->
+        <div id="pub-metrics-grid" class="mt-14 lg:mt-20 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6"></div>
+      </div>
+    </section>
+
+    <!-- 3. PHILOSOPHY & INDUSTRY COMPARISON -->
+    <section id="philosophy" data-quick-section="metrics" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <div class="flex items-center justify-center gap-2">
+            <span id="pub-phil-kicker" class="text-gold font-bold tracking-widest uppercase text-xs sm:text-sm"></span>
+            <button type="button" onclick="openAdminAtTab('metrics')" class="quick-edit-pill bg-amber-500 text-slate-950 text-xs font-bold px-2.5 py-0.5 rounded-full items-center gap-1">
+              <i class="fa-solid fa-sliders"></i> 編輯此區
+            </button>
+          </div>
+          <h2 id="pub-phil-title" class="font-serif-tc text-2xl sm:text-4xl font-bold text-navy mt-2"></h2>
+          <p id="pub-phil-desc" class="text-slate-600 mt-4 text-sm sm:text-base leading-relaxed"></p>
+        </div>
+
+        <!-- Comparison Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+            <div class="flex items-center gap-3 pb-4 border-b border-slate-200">
+              <span class="w-9 h-9 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center font-bold">✕</span>
+              <h3 id="pub-comp-left-title" class="font-serif-tc text-xl font-bold text-slate-800"></h3>
+            </div>
+            <ul id="pub-comp-left-list" class="mt-6 space-y-4 text-slate-600 text-sm sm:text-base"></ul>
+          </div>
+
+          <div class="bg-navy text-white border-2 border-gold rounded-2xl p-6 sm:p-8 shadow-xl relative">
+            <span class="absolute top-3 right-3 bg-gold text-slate-950 text-xs font-bold px-3 py-1 rounded-full">臨床實戰核心</span>
+            <div class="flex items-center gap-3 pb-4 border-b border-white/15">
+              <span class="w-9 h-9 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-400/40 flex items-center justify-center font-bold">✓</span>
+              <h3 id="pub-comp-right-title" class="font-serif-tc text-xl font-bold text-gold"></h3>
+            </div>
+            <ul id="pub-comp-right-list" class="mt-6 space-y-4 text-slate-200 text-sm sm:text-base"></ul>
+          </div>
+        </div>
+
+        <!-- Dynamic Features Cards -->
+        <div id="pub-features-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- 4. CLINICAL OBSERVATION ("前診所・後課室") -->
+    <section id="clinical-system" data-quick-section="instructor" class="py-16 lg:py-24 bg-slate-100 border-y border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl overflow-hidden shadow-xl border-4 border-white aspect-[16/11] bg-slate-200">
+              <img id="pub-clinical-image" src="" alt="前診所後課室臨床治療室" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 space-y-6">
+            <div class="flex items-center gap-2">
+              <span id="pub-clin-kicker" class="text-gold font-bold tracking-widest uppercase text-xs sm:text-sm"></span>
+              <button type="button" onclick="openAdminAtTab('instructor')" class="quick-edit-pill bg-amber-500 text-slate-950 text-xs font-bold px-2.5 py-0.5 rounded-full items-center gap-1">
+                <i class="fa-solid fa-sliders"></i> 編輯此區
+              </button>
+            </div>
+            <h2 id="pub-clin-title" class="font-serif-tc text-2xl sm:text-4xl font-bold text-navy leading-snug"></h2>
+            <p id="pub-clin-desc" class="text-slate-600 text-sm sm:text-base leading-relaxed"></p>
+            <div id="pub-clin-pillars" class="space-y-4 pt-1"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 250-HOUR DIPLOMA CURRICULUM & MODULES -->
+    <section id="curriculum" data-quick-section="courses" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <div class="flex items-center justify-center gap-2">
+            <span id="pub-curr-kicker" class="text-gold font-bold tracking-widest uppercase text-xs sm:text-sm"></span>
+            <button type="button" onclick="openAdminAtTab('courses')" class="quick-edit-pill bg-amber-500 text-slate-950 text-xs font-bold px-2.5 py-0.5 rounded-full items-center gap-1">
+              <i class="fa-solid fa-sliders"></i> 編輯課程
+            </button>
+          </div>
+          <h2 id="pub-curr-title" class="font-serif-tc text-2xl sm:text-4xl font-bold text-navy mt-2"></h2>
+          <p id="pub-curr-desc" class="text-slate-600 mt-3 text-sm sm:text-base"></p>
+        </div>
+
+        <!-- Course Overview & Tuition/Hours Banner -->
+        <div class="mb-10 bg-navy text-white rounded-2xl p-6 sm:p-8 border border-amber-400/30 shadow-lg grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 space-y-2">
+            <div class="text-xs font-bold tracking-wider uppercase text-gold">DIPLOMA PROGRAMME OVERVIEW</div>
+            <h3 id="pub-curr-overview-title" class="font-serif-tc text-xl sm:text-2xl font-bold"></h3>
+            <p id="pub-curr-overview-desc" class="text-slate-300 text-sm leading-relaxed"></p>
+          </div>
+          <div class="lg:col-span-5 grid grid-cols-2 gap-3 bg-white/5 rounded-xl p-4 border border-white/10">
+            <div>
+              <div class="text-[11px] text-amber-300 font-semibold">總課時及認證</div>
+              <div id="pub-curr-hours-info" class="text-sm sm:text-base font-bold text-white mt-0.5"></div>
+            </div>
+            <div>
+              <div class="text-[11px] text-amber-300 font-semibold">學費及支援安排</div>
+              <div id="pub-curr-fee-info" class="text-sm sm:text-base font-bold text-white mt-0.5"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="pub-courses-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- 6. GRADUATE ACHIEVEMENTS & HANDWRITTEN TESTIMONIALS -->
+    <section id="graduates" data-quick-section="graduates" class="py-16 lg:py-24 bg-slate-50 border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <div class="flex items-center justify-center gap-2">
+            <span id="pub-grad-kicker" class="text-gold font-bold tracking-widest uppercase text-xs sm:text-sm"></span>
+            <button type="button" onclick="openAdminAtTab('graduates')" class="quick-edit-pill bg-amber-500 text-slate-950 text-xs font-bold px-2.5 py-0.5 rounded-full items-center gap-1">
+              <i class="fa-solid fa-sliders"></i> 編輯實績
+            </button>
+          </div>
+          <h2 id="pub-grad-title" class="font-serif-tc text-2xl sm:text-4xl font-bold text-navy mt-2"></h2>
+          <p id="pub-grad-desc" class="text-slate-600 mt-3 text-sm sm:text-base"></p>
+        </div>
+
+        <!-- Graduate Outcome Cards -->
+        <div id="pub-graduates-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16"></div>
+
+        <!-- Testimonials & Handwritten Notes -->
+        <div data-quick-section="testimonials" class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-8">
+            <div>
+              <h3 id="pub-testi-heading" class="font-serif-tc text-xl sm:text-2xl font-bold text-navy"></h3>
+              <p class="text-slate-500 text-sm mt-1">點擊學員親筆信或評價圖卡可放大檢視</p>
+            </div>
+            <button type="button" onclick="openAdminAtTab('testimonials')" class="quick-edit-pill bg-amber-500 text-slate-950 text-xs font-bold px-3 py-1.5 rounded-full items-center gap-1">
+              <i class="fa-solid fa-sliders"></i> 編輯見證
+            </button>
+          </div>
+          <div id="pub-testimonials-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. INSTRUCTOR PROFILE -->
+    <section id="instructor" data-quick-section="instructor" class="py-16 lg:py-24 bg-white border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-navy rounded-3xl p-8 sm:p-12 text-white shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div class="lg:col-span-4">
+            <div class="rounded-2xl overflow-hidden border-2 border-gold shadow-xl aspect-[3/4] max-w-xs mx-auto bg-slate-800">
+              <img id="pub-instructor-photo" src="" alt="導師肖像" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+          <div class="lg:col-span-8 space-y-5">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-gold font-bold tracking-widest uppercase text-xs sm:text-sm">FOUNDER & LEAD INSTRUCTOR</span>
+              <button type="button" onclick="openAdminAtTab('instructor')" class="quick-edit-pill bg-amber-500 text-slate-950 text-xs font-bold px-2.5 py-0.5 rounded-full items-center gap-1">
+                <i class="fa-solid fa-sliders"></i> 編輯導師
+              </button>
+            </div>
+            <h2 id="pub-instructor-name" class="font-serif-tc text-2xl sm:text-4xl font-bold text-white"></h2>
+            <p id="pub-instructor-role" class="text-amber-300 font-medium text-sm sm:text-base"></p>
+            <p id="pub-instructor-bio" class="text-slate-300 text-sm sm:text-base leading-relaxed"></p>
+            <div id="pub-instructor-creds" class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-sm text-slate-200"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SIT TRIAL BOOKING & CONTACT SECTION -->
+    <section id="booking" data-quick-section="testimonials" class="py-16 lg:py-24 bg-slate-100 border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-5 space-y-6">
+            <div class="flex items-center gap-2">
+              <span class="text-gold font-bold tracking-widest uppercase text-xs sm:text-sm">FREE TRIAL & CONTACT</span>
+              <button type="button" onclick="openAdminAtTab('testimonials')" class="quick-edit-pill bg-amber-500 text-slate-950 text-xs font-bold px-2.5 py-0.5 rounded-full items-center gap-1">
+                <i class="fa-solid fa-sliders"></i> 編輯聯絡資訊
+              </button>
+            </div>
+            <h2 id="pub-contact-heading" class="font-serif-tc text-2xl sm:text-4xl font-bold text-navy"></h2>
+            <p id="pub-contact-desc" class="text-slate-600 text-sm sm:text-base leading-relaxed"></p>
+
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center flex-shrink-0">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-navy text-sm">學院及治療中心地址</div>
+                  <div id="pub-contact-address" class="text-slate-600 text-sm mt-0.5"></div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center flex-shrink-0">
+                  <i class="fa-brands fa-whatsapp text-lg"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-navy text-sm">電話 / WhatsApp 預約專線</div>
+                  <div id="pub-contact-phone" class="text-slate-600 text-sm mt-0.5"></div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center flex-shrink-0">
+                  <i class="fa-regular fa-clock"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-navy text-sm">開放與諮詢時間</div>
+                  <div id="pub-contact-hours" class="text-slate-600 text-sm mt-0.5"></div>
+                </div>
+              </div>
+
+              <a id="pub-whatsapp-link" href="https://wa.me/85293094093" target="_blank" rel="noopener" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 px-5 rounded-xl shadow transition flex items-center justify-center gap-2 text-sm">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>WhatsApp 即時查詢及預約 SIT 試堂</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-slate-200">
+              <h3 class="font-serif-tc text-xl sm:text-2xl font-bold text-navy mb-2">免費試堂 (SIT 堂) 與課程諮詢登記</h3>
+              <p class="text-slate-500 text-sm mb-6">填妥表格後，學院顧問將盡快聯絡安排旁聽或一對一諮詢。</p>
+
+              <form id="booking-form" onsubmit="handleBookingSubmit(event)" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1.5">姓名 / 稱呼 *</label>
+                    <input type="text" id="form-name" required placeholder="例如：陳小姐 / Mr. Chan" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm">
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1.5">聯絡電話 / WhatsApp *</label>
+                    <input type="tel" id="form-phone" required placeholder="例如：9309 4093" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm">
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1.5">感興趣項目 *</label>
+                  <select id="form-topic" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm bg-white">
+                    <option value="免費試堂 (SIT 堂旁聽體驗)">免費試堂 (SIT 堂旁聽體驗)</option>
+                    <option value="250 小時臨床催眠治療師文憑課程">250 小時臨床催眠治療師文憑課程</option>
+                    <option value="一對一臨床催眠治療服務轉介">一對一臨床催眠治療服務轉介</option>
+                    <option value="畢業生首半年零租金治療室查詢">畢業生首半年零租金治療室查詢</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1.5">備註或方便時段（選填）</label>
+                  <textarea id="form-message" rows="3" placeholder="可填寫希望旁聽的日期、背景或想了解的重點..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-navy bg-navy-hover text-white font-bold py-4 rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-base border border-amber-400/30">
+                  <i class="fa-solid fa-paper-plane text-gold"></i>
+                  <span>提交預約申請</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FOOTER -->
+    <footer class="bg-navy text-slate-400 py-10 border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="text-center md:text-left">
+          <div id="pub-footer-copyright" class="text-xs sm:text-sm text-slate-300"></div>
+          <div id="pub-footer-disclaimer" class="text-xs text-slate-500 mt-1"></div>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm">
+          <a href="#hero" class="hover:text-gold transition">回到頂部</a>
+          <a href="#curriculum" class="hover:text-gold transition">課程大綱</a>
+          <a href="#booking" class="hover:text-gold transition">預約試堂</a>
+          <button type="button" onclick="handleAdminFabClick()" class="text-amber-300 hover:text-amber-200 font-semibold underline underline-offset-4 transition">
+            後台管理登入
+          </button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+  <!-- =====================================================================
+       FLOATING ADMIN ACCESS BUTTON (Visitors see Admin Login trigger)
+       ===================================================================== -->
+  <div id="admin-fab-wrap" class="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-2">
+    <button id="admin-fab-btn" type="button" onclick="handleAdminFabClick()" class="bg-slate-900 hover:bg-slate-800 text-white border-2 border-amber-400 shadow-2xl px-5 py-3.5 rounded-full font-bold text-xs sm:text-sm flex items-center gap-2.5 transition transform hover:scale-105">
+      <i id="admin-fab-icon" class="fa-solid fa-user-shield text-amber-400"></i>
+      <span id="admin-fab-label">後台管理登入</span>
+    </button>
+  </div>
+
+
+  <!-- =====================================================================
+       ADMIN LOGIN MODAL (Password Authentication + Default Hint)
+       ===================================================================== -->
+  <div id="admin-login-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-slate-200">
+      <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+        <div class="flex items-center gap-2.5">
+          <div class="w-10 h-10 rounded-xl bg-navy text-gold flex items-center justify-center">
+            <i class="fa-solid fa-lock"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg text-navy">管理員後台登入</h3>
+            <p class="text-xs text-slate-500">請輸入管理員密碼以編輯全站內容</p>
+          </div>
+        </div>
+        <button type="button" onclick="closeModal('admin-login-modal')" class="text-slate-400 hover:text-slate-700 text-2xl leading-none">&times;</button>
+      </div>
+
+      <form id="admin-login-form" onsubmit="handleAdminLogin(event)" class="mt-5 space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1.5">管理員密碼</label>
+          <input type="password" id="admin-password-input" required placeholder="輸入管理員密碼" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm">
+          <p class="mt-2 text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2">
+            預設管理員密碼：<strong class="font-mono">admin123</strong>（登入後可於後台隨時更改密碼）
+          </p>
+          <p id="admin-login-error" class="mt-2 text-xs text-rose-600 font-medium hidden">密碼錯誤，請重新輸入。</p>
+        </div>
+
+        <button type="submit" class="w-full bg-navy bg-navy-hover text-white font-bold py-3 rounded-xl shadow transition text-sm">
+          登入後台管理系統
+        </button>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- =====================================================================
+       FULL ADMIN BACKEND PANEL (Tabbed Management Console)
+       ===================================================================== -->
+  <div id="admin-panel-modal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4">
+    <div class="bg-white rounded-2xl w-full max-w-6xl h-[92vh] shadow-2xl border border-slate-300 flex flex-col overflow-hidden">
+
+      <!-- Top Bar -->
+      <div class="bg-navy text-white px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3 border-b border-white/10">
+        <div class="flex items-center gap-3">
+          <span class="bg-gold text-slate-950 text-xs font-bold px-2.5 py-1 rounded-md">ADMIN CMS</span>
+          <div>
+            <h2 class="font-bold text-base sm:text-lg leading-tight">全站後台管理控制台</h2>
+            <p class="text-[11px] text-slate-300 hidden sm:block">無需經 GitHub 修改程式碼，直接在後台修改所有文字與圖片並自動儲存至本機</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="closeModal('admin-panel-modal')" class="bg-white/15 hover:bg-white/25 text-amber-300 border border-amber-400/40 text-xs sm:text-sm font-bold px-3.5 py-2 rounded-xl flex items-center gap-1.5">
+            <i class="fa-solid fa-eye"></i> 返回前台預覽
+          </button>
+          <button type="button" onclick="saveAllAdminChanges(true)" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold px-3.5 py-2 rounded-xl shadow flex items-center gap-1.5">
+            <i class="fa-solid fa-floppy-disk"></i> 儲存至本機
+          </button>
+          <button type="button" onclick="exportStandaloneHTML()" class="bg-gold hover:bg-gold-dark text-slate-950 text-xs sm:text-sm font-bold px-3.5 py-2 rounded-xl shadow flex items-center gap-1.5">
+            <i class="fa-solid fa-file-export"></i> 下載已修改嘅完整網頁 (.html)
+          </button>
+          <button type="button" onclick="openResetConfirm()" class="bg-rose-600/90 hover:bg-rose-600 text-white text-xs sm:text-sm font-semibold px-3 py-2 rounded-xl flex items-center gap-1.5">
+            <i class="fa-solid fa-rotate-left"></i> 重置預設
+          </button>
+          <button type="button" onclick="logoutAdmin()" class="bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-medium px-3 py-2 rounded-xl flex items-center gap-1.5">
+            <i class="fa-solid fa-right-from-bracket"></i> 登出
+          </button>
+        </div>
+      </div>
+
+      <!-- Body: Sidebar Tabs + Content Editor -->
+      <div class="flex-1 flex flex-col md:flex-row min-h-0">
+        <!-- Tabs Sidebar -->
+        <aside class="md:w-64 bg-slate-50 border-b md:border-b-0 md:border-r border-slate-200 p-2 sm:p-3 flex md:flex-col gap-1.5 overflow-x-auto md:overflow-y-auto flex-shrink-0">
+          <button type="button" data-admin-tab="brand" onclick="switchAdminTab('brand')" class="admin-tab-btn whitespace-nowrap text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2.5 transition">
+            <i class="fa-solid fa-palette w-4 text-center"></i> 品牌、色彩、字體與導覽列
+          </button>
+          <button type="button" data-admin-tab="metrics" onclick="switchAdminTab('metrics')" class="admin-tab-btn whitespace-nowrap text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2.5 transition">
+            <i class="fa-solid fa-chart-line w-4 text-center"></i> 首頁主視覺與核心數據
+          </button>
+          <button type="button" data-admin-tab="philosophy" onclick="switchAdminTab('philosophy')" class="admin-tab-btn whitespace-nowrap text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2.5 transition">
+            <i class="fa-solid fa-scale-balanced w-4 text-center"></i> 辦學理念與臨床實戰分區
+          </button>
+          <button type="button" data-admin-tab="courses" onclick="switchAdminTab('courses')" class="admin-tab-btn whitespace-nowrap text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2.5 transition">
+            <i class="fa-solid fa-graduation-cap w-4 text-center"></i> 250 小時文憑課程與單元
+          </button>
+          <button type="button" data-admin-tab="instructor" onclick="switchAdminTab('instructor')" class="admin-tab-btn whitespace-nowrap text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2.5 transition">
+            <i class="fa-solid fa-user-tie w-4 text-center"></i> 導師簡介與畢業生／親筆信見證
+          </button>
+          <button type="button" data-admin-tab="media" onclick="switchAdminTab('media')" class="admin-tab-btn whitespace-nowrap text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2.5 transition">
+            <i class="fa-solid fa-images w-4 text-center"></i> 圖片庫與一鍵替換
+          </button>
+          <button type="button" data-admin-tab="contact" onclick="switchAdminTab('contact')" class="admin-tab-btn whitespace-nowrap text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2.5 transition">
+            <i class="fa-solid fa-address-book w-4 text-center"></i> 聯絡資料與預約紀錄
+          </button>
+          <button type="button" data-admin-tab="security" onclick="switchAdminTab('security')" class="admin-tab-btn whitespace-nowrap text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2.5 transition">
+            <i class="fa-solid fa-key w-4 text-center"></i> 密碼與備份還原
+          </button>
+        </aside>
+
+        <!-- Dynamic Tab Workspace -->
+        <main id="admin-tab-workspace" class="flex-1 admin-scroll overflow-y-auto p-4 sm:p-6 bg-white"></main>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- =====================================================================
+       LIGHTBOX & RESET CONFIRM MODALS
+       ===================================================================== -->
+  <div id="lightbox-modal" onclick="closeModal('lightbox-modal')" class="fixed inset-0 z-50 hidden bg-slate-950/85 backdrop-blur-sm flex items-center justify-center p-4 cursor-zoom-out">
+    <div class="relative max-w-3xl w-full bg-white rounded-2xl p-4 shadow-2xl" onclick="event.stopPropagation()">
+      <img id="lightbox-img" src="" alt="見證放大預覽" class="w-full max-h-[75vh] object-contain rounded-xl mx-auto">
+      <div id="lightbox-caption" class="mt-3 text-sm text-slate-700 font-medium text-center"></div>
+      <button type="button" onclick="closeModal('lightbox-modal')" class="mt-3 w-full bg-navy text-white py-2.5 rounded-xl text-sm font-bold">關閉預覽</button>
+    </div>
+  </div>
+
+  <div id="reset-confirm-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl text-center">
+      <div class="w-12 h-12 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center mx-auto text-xl mb-3">
+        <i class="fa-solid fa-triangle-exclamation"></i>
+      </div>
+      <h3 class="font-bold text-lg text-navy">確定重置為預設範本？</h3>
+      <p class="text-xs text-slate-500 mt-2">此操作會還原所有網頁文字、課程與圖片為預設內容（管理員密碼會保留）。</p>
+      <div class="grid grid-cols-2 gap-3 mt-5">
+        <button type="button" onclick="closeModal('reset-confirm-modal')" class="py-2.5 rounded-xl border border-slate-300 text-sm font-medium text-slate-700">取消</button>
+        <button type="button" onclick="confirmResetSiteData()" class="py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-sm font-bold">確定重置</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Banner -->
+  <div id="toast" class="fixed bottom-20 right-5 z-50 hidden bg-slate-900 text-white px-4 py-3 rounded-xl shadow-xl border border-amber-400/50 text-xs sm:text-sm flex items-center gap-2">
+    <i class="fa-solid fa-circle-check text-emerald-400"></i>
+    <span id="toast-text"></span>
+  </div>
+
+
+  <!-- =====================================================================
+       APPLICATION STATE, RENDER ENGINE & FULL ADMIN CMS LOGIC
+       ===================================================================== -->
+  <script>
+    const STORAGE_SITE_KEY = 'hkhi_cms_site_v2';
+    const STORAGE_AUTH_KEY = 'hkhi_cms_auth_v2';
+    const STORAGE_BOOKINGS_KEY = 'hkhi_cms_bookings_v2';
+    const DEFAULT_ADMIN_PASS = 'admin123';
+
+    // Clean inline SVG data URLs so there are zero external broken images
+    function makeSvgDataUrl(bgHex, fgHex, titleText, subText) {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="${bgHex}"/>
+            <stop offset="100%" stop-color="#182C4E"/>
+          </linearGradient>
+        </defs>
+        <rect width="800" height="560" fill="url(#g)"/>
+        <circle cx="660" cy="110" r="140" fill="${fgHex}" fill-opacity="0.12"/>
+        <circle cx="140" cy="460" r="170" fill="${fgHex}" fill-opacity="0.08"/>
+        <rect x="64" y="64" width="672" height="432" rx="24" fill="none" stroke="${fgHex}" stroke-opacity="0.45" stroke-width="2"/>
+        <text x="400" y="255" text-anchor="middle" fill="${fgHex}" font-size="38" font-family="Noto Serif TC, serif" font-weight="700">${escapeXml(titleText)}</text>
+        <text x="400" y="308" text-anchor="middle" fill="#E2E8F0" font-size="22" font-family="Noto Sans TC, sans-serif">${escapeXml(subText)}</text>
+      </svg>`;
+      return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    function escapeXml(str) {
+      return String(str).replace(/[<>&'"]/g, c => ({
+        '<': '&lt;', '>': '&gt;', '&': '&amp;', "'": '&apos;', '"': '&quot;'
+      }[c]));
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? '').replace(/[<>&"']/g, c => ({
+        '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;', "'": '&#39;'
+      }[c]));
+    }
+
+    function escapeAttr(str) {
+      return escapeHtml(str).replace(/`/g, '&#96;');
+    }
+
+    function shadeHex(hex, percent) {
+      let clean = (hex || '#0F1E36').replace('#', '');
+      if (clean.length === 3) clean = clean.split('').map(ch => ch + ch).join('');
+      const num = parseInt(clean, 16);
+      if (Number.isNaN(num)) return hex;
+      const r = Math.min(255, Math.max(0, ((num >> 16) & 0xff) + percent));
+      const g = Math.min(255, Math.max(0, ((num >> 8) & 0xff) + percent));
+      const b = Math.min(255, Math.max(0, (num & 0xff) + percent));
+      return '#' + [r, g, b].map(v => v.toString(16).padStart(2, '0')).join('');
+    }
+
+    function createDefaultSiteData() {
+      return {
+        adminPassword: DEFAULT_ADMIN_PASS,
+        brand: {
+          pageTitle: '香港臨床催眠培訓學院 | 250 小時臨床催眠治療師文憑課程',
+          brandName: '香港臨床催眠培訓學院',
+          brandSub: 'Hong Kong Clinical Hypnosis Institute',
+          heroBadge: '英國資歷架構 Level 4 標準・前線治療中心實戰培訓',
+          heroTitle: '拒絕紙上談兵：<span class="text-gold">走進真實治療室</span>的催眠治療師專業培訓',
+          heroSubtitle: '由現役前線臨床催眠治療師親授，結合「前診所・後課室」雙軌模式。學員於嚴格保密協議下觀摩真實情緒個案，畢業後更享首半年零租金治療室支援，穩健踏上執業之路。',
+          primaryCtaText: '預約免費試堂 (SIT 堂)',
+          primaryCtaUrl: '#booking',
+          secondaryCtaText: '瀏覽 250 小時課程大綱',
+          secondaryCtaUrl: '#curriculum',
+          navCtaText: '預約免費試堂',
+          navCtaUrl: '#booking',
+          heroCardTitle: '油麻地彌敦道 525 號寶寧大廈',
+          heroCardSub: '港鐵站 B 出口步行約 1 分鐘・敬請預約',
+          primaryColor: '#0F1E36',
+          accentColor: '#C9A050',
+          fontScale: 1,
+          navItems: [
+            { id: 'nav-1', label: '辦學理念', href: '#philosophy' },
+            { id: 'nav-2', label: '前診所後課室', href: '#clinical-system' },
+            { id: 'nav-3', label: '250小時文憑', href: '#curriculum' },
+            { id: 'nav-4', label: '畢業生實績', href: '#graduates' },
+            { id: 'nav-5', label: '導師簡介', href: '#instructor' },
+            { id: 'nav-6', label: '聯絡與試堂', href: '#booking' }
+          ]
+        },
+        metricsSection: {
+          kicker: 'CLINICAL OUTCOMES & PHILOSOPHY',
+          title: '為何許多人考獲證書，卻依然不敢接第一個案？',
+          desc: '催眠治療不是背誦催眠稿的表演，而是處理人類潛意識與情緒結界的嚴謹專業。我們徹底改革傳統培訓模式，讓學員在真實臨床環境中累積信心。',
+          compLeftTitle: '坊間純理論培訓常見困局',
+          compLeftPoints: [
+            '同學之間互相扮演練習，缺乏真實求助者的情緒張力與突發阻抗。',
+            '部分導師脫離前線臨床，難以傳授應對焦慮、失眠或創傷的臨場判斷。',
+            '死背固定催眠稿 (Scripts)，面對不同求助者時缺乏彈性與應變能力。',
+            '畢業後缺乏場地與督導，高昂診室租金令新手治療師難以起步。'
+          ],
+          compRightTitle: '本院現役臨床導師實戰系統',
+          compRightPoints: [
+            '在求助者同意及嚴格保密下觀摩真實個案，見證導師處理情緒的完整過程。',
+            '教授 Non-Induction 非導入法、年齡回溯 (AR) 與無稿即時引導，按需施治。',
+            '每堂提供完整課堂錄音與講義，畢業後享終身免費復訓及每週舊生練習會。',
+            '畢業後首半年零租金借用油麻地治療室起步，無痛建立個人治療實務。'
+          ],
+          metrics: [
+            { id: 'm-1', value: '2,000+', label: '真實臨床個案累積經驗' },
+            { id: 'm-2', value: 'Level 4', label: '參照英國資歷架構標準' },
+            { id: 'm-3', value: '250 小時', label: '系統理論 + 真實個案觀摩' },
+            { id: 'm-4', value: '首半年 $0', label: '畢業生零租金治療室支援' }
+          ],
+          features: [
+            { id: 'f-1', icon: 'fa-eye', title: '真實個案現場觀摩', desc: '打破純紙上談兵模式，在嚴格保密原則下進入治療中心觀摩導師處理真實情緒與身心個案。' },
+            { id: 'f-2', icon: 'fa-certificate', title: '國際認可專業資歷', desc: '課程參照英國資歷架構第 4 級 (Level 4) 標準設計，完成考核可申請英國劍橋國際書院 (CIC) Diploma 資歷。' },
+            { id: 'f-3', icon: 'fa-door-open', title: '首半年零租金治療室', desc: '畢業生可享首半年零租金借用油麻地治療室起步，減輕初期開業成本，專注累積臨床經驗。' },
+            { id: 'f-4', icon: 'fa-headphones', title: '課堂錄音與終身復訓', desc: '每堂提供完整課堂錄音供課後反覆溫習，並享有終身免費復訓權利，持續打磨治療手法。' },
+            { id: 'f-5', icon: 'fa-people-group', title: '每週舊生實戰練習會', desc: '定期舉辦實戰練習與個案交流，由導師提供專業督導與回饋，助你建立穩固執業信心。' },
+            { id: 'f-6', icon: 'fa-chalkboard-user', title: '免費試堂 (SIT 堂)', desc: '報讀前歡迎預約親臨課堂旁聽體驗，親身感受教學節奏與氛圍後再作決定。' }
+          ]
+        },
+        coursesSection: {
+          kicker: '250-HOUR CLINICAL DIPLOMA',
+          title: '250 小時臨床催眠治療師文憑課程大綱',
+          desc: '涵蓋導入技術、無稿引導、年齡回溯、情緒與身心個案處理，並結合臨床觀摩與執業支援。',
+          overviewTitle: '循序漸進・由基礎導入到前線臨床個案實戰',
+          overviewDesc: '課程專為希望建立紮實催眠治療能力、協助求助者處理情緒困擾或發展專業治療事業的人士而設，每堂附完整課堂錄音及講義，畢業後更享終身免費復訓。',
+          hoursInfo: '共 250 小時・參照 UK Level 4・可申報 CIC Diploma',
+          feeInfo: '歡迎預約免費 SIT 試堂・畢業享首半年零租金治療室',
+          modules: [
+            {
+              id: 'mod-1',
+              badge: '第一階段・基礎與導入',
+              title: '潛意識運作與催眠導入技術',
+              hours: '60 小時',
+              desc: '建立紮實的催眠科學與心理基礎，掌握安全有效的導入與深化技巧。',
+              highlights: ['意識與潛意識運作機制', '催眠敏感度測試與建議性', '漸進式放鬆與快速導入法', '自我催眠減壓與睡眠調理'],
+              featured: false
+            },
+            {
+              id: 'mod-2',
+              badge: '第二階段・進階治療技術',
+              title: '非導入法、年齡回溯與無稿引導',
+              hours: '65 小時',
+              desc: '擺脫死背催眠稿，學會按求助者當下狀態進行自然對話與深層潛意識探索。',
+              highlights: ['Non-Induction 非導入法', '年齡回溯 (AR) 尋找根源', '電影法與情緒抽離技術', '戒煙、習慣重塑與目標設定'],
+              featured: false
+            },
+            {
+              id: 'mod-3',
+              badge: '第三階段・臨床情緒專科',
+              title: '焦慮、抑鬱傾向與身心個案處理',
+              hours: '65 小時',
+              desc: '針對都市常見情緒困擾與身心症候群，學習系統化評估與溫和轉化策略。',
+              highlights: ['焦慮、恐懼與情緒內耗處理', '抑鬱情緒支援與內在資源建立', '內在小孩療癒與原生家庭議題', '臨床倫理、安全界線與轉介'],
+              featured: false
+            },
+            {
+              id: 'mod-4',
+              badge: '第四階段・臨床觀摩與執業',
+              title: '真實個案觀摩、考核與起步支援',
+              hours: '60 小時',
+              desc: '走進治療中心觀摩真實個案處理，完成考核並銜接畢業後執業與零租金治療室支援。',
+              highlights: ['治療中心真實個案觀摩', '臨床個案紀錄與督導回饋', 'CIC 文憑考核與資格申請', '首半年零租金治療室起步'],
+              featured: true
+            }
+          ]
+        },
+        instructorSection: {
+          clinKicker: '前診所・後課室雙軌模式',
+          clinTitle: '結合前線治療中心的真實臨床教學',
+          clinDesc: '學院與前線催眠治療中心緊密結合，將每日真實接診的經驗直接帶入課堂，讓學員學到真正能落地的臨床功夫。',
+          pillars: [
+            { id: 'pil-1', num: '01', title: '前期深度諮詢與建立信任', desc: '學習如何透過精準提問釐清求助者核心困擾，建立安全感與專業信任關係。' },
+            { id: 'pil-2', num: '02', title: '靈活運用非導入法與年齡回溯', desc: '針對不同個案的防禦機制與情緒深度，靈活切換引導策略，避免生搬硬套。' },
+            { id: 'pil-3', num: '03', title: '嚴謹保密、倫理與跨界協作', desc: '所有個案觀摩均恪守保密守則與專業倫理，清晰界定催眠治療與醫療轉介界線。' }
+          ],
+          name: 'Catman Chung（創辦人及首席導師）',
+          role: '資深臨床催眠治療師・前線治療中心主理人・國際認證發證導師',
+          bio: '多年來於香港前線從事臨床催眠治療與培訓工作，累積豐富真實情緒個案經驗。致力打破催眠培訓「只教理論、缺乏實戰」的隔閡，透過真實個案觀摩、課堂錄音、終身免費復訓及首半年零租金治療室，陪伴學員一步步成為自信專業的臨床催眠治療師。',
+          credentials: [
+            '英國劍橋國際書院 (CIC) 認可課程總監',
+            '參照英國資歷架構 Level 4 課程設計',
+            '累積超過 2,000+ 宗真實臨床個案經驗',
+            '香港油麻地前線催眠治療中心主理人'
+          ]
+        },
+        graduatesSection: {
+          kicker: 'GRADUATE ACHIEVEMENTS',
+          title: '畢業生執業成就與臨床實戰見證',
+          desc: '不同背景的學員透過系統化訓練與臨床觀摩，成功將催眠治療應用於專業執業、輔導及助人工作中。',
+          graduates: [
+            {
+              id: 'grad-1',
+              imageKey: 'grad1',
+              badge: '首半年零租金起步',
+              name: '畢業治療師・阿明',
+              role: '前企業培訓主任 → 臨床催眠治療師',
+              summary: '善用畢業後首半年零租金治療室順利展開首階段個案服務，現已建立穩定預約，專注協助受失眠與職場焦慮困擾的都市人。'
+            },
+            {
+              id: 'grad-2',
+              imageKey: 'grad2',
+              badge: '助人專業進修',
+              name: '畢業學員・Grace',
+              role: '青少年與家庭輔導工作者',
+              summary: '將 Non-Induction 非導入法與年齡回溯技巧融入日常輔導工作，協助受情緒困擾的青年更溫和地梳理內在壓力。'
+            },
+            {
+              id: 'grad-3',
+              imageKey: 'grad3',
+              badge: '終身復訓與實戰',
+              name: '畢業治療師・Jason',
+              role: '在職轉型・每週參與舊生練習會',
+              summary: '透過每週舊生實戰練習會與導師督導持續精進手法，面對複雜情緒個案時更具條理與臨場信心。'
+            }
+          ]
+        },
+        testimonialsSection: {
+          heading: '學員親筆感謝信與真實評價',
+          items: [
+            {
+              id: 'testi-1',
+              imageKey: 'testi1',
+              author: '第 19 屆畢業生・Cathy',
+              tag: '親筆感謝信 #1',
+              quote: '「親眼觀摩導師處理真實個案那一刻印象最深，以前睇書只係概念，現場睇先明白點樣跟住求助者嘅情緒走。」',
+              fullLetter: '感謝 Catman 導師喺課堂上毫無保留分享臨床判斷！以前睇書總覺得催眠好抽象，但親眼觀摩真實個案同埋聽返每堂錄音之後，真正明白點樣聆聽求助者潛意識嘅訊號，亦好感恩畢業後有零租金治療室同復訓支援。'
+            },
+            {
+              id: 'testi-2',
+              imageKey: 'testi2',
+              author: '第 21 屆畢業生・Derek',
+              tag: '課堂錄音與復訓好評',
+              quote: '「每堂都有完整錄音可以返去慢慢聽、慢慢練，加上可以免費返嚟復訓，零基礎都可以一步步跟得上。」',
+              fullLetter: '本身完全冇心理學或催眠背景，一開始都擔心跟唔上。好彩每堂都有錄音可以重溫細節，加上可以返嚟復訓同參加練習會，依家我可以清晰咁為個案做諮詢同引導。'
+            },
+            {
+              id: 'testi-3',
+              imageKey: 'testi3',
+              author: '第 22 屆畢業生・Suki',
+              tag: '治療室支援回饋',
+              quote: '「畢業初期最驚搵唔到合適又安心嘅地方見客，有首半年零租金治療室支援真係幫咗新手好大忙。」',
+              fullLetter: '由旁聽免費 SIT 堂開始已經覺得呢度好務實。畢業之後可以直接借用油麻地治療室起步，首半年零租金大大減輕咗初期壓力，令我可以專心做好每一個個案。'
+            }
+          ],
+          contactHeading: '預約免費試堂 (SIT 堂) 或一對一諮詢',
+          contactDesc: '歡迎預約親臨油麻地中心旁聽免費試堂，或透過 WhatsApp 查詢 250 小時文憑課程及一對一催眠治療服務詳情。',
+          address: '九龍油麻地彌敦道 525 號寶寧大廈 A 座 17 樓 05 室（油麻地站 B 出口，須先預約）',
+          phone: '9309 4093（電話 / WhatsApp）',
+          email: 'info@hypnosis-hk-sample.example',
+          whatsappUrl: 'https://wa.me/85293094093',
+          hours: '星期一至日：10:00 – 21:30（課程、試堂及治療服務均採預約制）',
+          footerCopyright: '© 2026 香港臨床催眠培訓學院 Hong Kong Clinical Hypnosis Institute. All Rights Reserved.',
+          footerDisclaimer: '免責聲明：課程資訊與認證安排以學院最新公布為準；催眠治療屬輔助身心健康服務，嚴重精神或醫療狀況請同時諮詢註冊醫生或專業醫護人員。'
+        },
+        images: {
+          logo: makeSvgDataUrl('#0F1E36', '#C9A050', 'HKHI', '臨床催眠培訓學院'),
+          hero: makeSvgDataUrl('#0F1E36', '#C9A050', '250 小時臨床催眠文憑', '真實個案觀摩・Level 4 標準・零租金治療室'),
+          clinical: makeSvgDataUrl('#162B4D', '#E2C07D', '前診所・後課室', '油麻地專業催眠治療與實戰教學基地'),
+          instructor: makeSvgDataUrl('#0F1E36', '#C9A050', '首席臨床導師', 'Catman Chung・前線治療與培訓'),
+          grad1: makeSvgDataUrl('#1A3156', '#C9A050', '畢業生實績 #1', '首半年零租金治療室起步'),
+          grad2: makeSvgDataUrl('#1A3156', '#E2C07D', '畢業生實績 #2', '助人專業結合臨床催眠'),
+          grad3: makeSvgDataUrl('#1A3156', '#C9A050', '畢業生實績 #3', '每週舊生練習與督導成長'),
+          testi1: makeSvgDataUrl('#FDF8EE', '#0F1E36', '學員親筆感謝信 #1', '「真實個案觀摩令我真正掌握臨床節奏」'),
+          testi2: makeSvgDataUrl('#F8FAFC', '#0F1E36', '學員回饋截圖 #2', '「完整課堂錄音 + 終身免費復訓」'),
+          testi3: makeSvgDataUrl('#FDF8EE', '#0F1E36', '學員回饋截圖 #3', '「畢業後順利展開個人治療服務」')
+        }
+      };
+    }
+
+    // Load or initialize site state
+    let siteData = loadSiteData();
+    let isAdminLoggedIn = sessionStorage.getItem(STORAGE_AUTH_KEY) === '1';
+    let currentAdminTab = 'brand';
+    let toastTimer = null;
+
+    function loadSiteData() {
+      try {
+        const raw = localStorage.getItem(STORAGE_SITE_KEY);
+        if (!raw) return createDefaultSiteData();
+        const parsed = JSON.parse(raw);
+        return mergeDeep(createDefaultSiteData(), parsed);
+      } catch (e) {
+        console.error('Failed to load site data:', e);
+        return createDefaultSiteData();
+      }
+    }
+
+    function mergeDeep(target, source) {
+      if (!source || typeof source !== 'object') return target;
+      for (const key of Object.keys(source)) {
+        if (Array.isArray(source[key])) {
+          target[key] = source[key];
+        } else if (source[key] && typeof source[key] === 'object') {
+          target[key] = mergeDeep(target[key] || {}, source[key]);
+        } else if (source[key] !== undefined) {
+          target[key] = source[key];
+        }
+      }
+      return target;
+    }
+
+    function saveAllAdminChanges(showNotice = true) {
+      try {
+        localStorage.setItem(STORAGE_SITE_KEY, JSON.stringify(siteData));
+        renderPublicSite();
+        if (showNotice) showToast('所有後台修改已儲存至本機並即時更新前台！');
+      } catch (e) {
+        showToast('儲存失敗：圖片總容量可能超出瀏覽器限制，請使用較小相片');
+      }
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const text = document.getElementById('toast-text');
+      if (!toast || !text) return;
+      text.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('hidden'), 3200);
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      if (menu) menu.classList.toggle('hidden');
+    }
+
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.add('hidden');
+    }
+
+    function openModal(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.remove('hidden');
+    }
+
+    function updateAdminFab() {
+      const label = document.getElementById('admin-fab-label');
+      const icon = document.getElementById('admin-fab-icon');
+      const headerLabel = document.getElementById('header-admin-label');
+      if (isAdminLoggedIn) {
+        if (label) label.textContent = '開啟後台控制台';
+        if (icon) icon.className = 'fa-solid fa-sliders text-amber-400';
+        if (headerLabel) headerLabel.textContent = '後台控制台';
+      } else {
+        if (label) label.textContent = '後台管理登入';
+        if (icon) icon.className = 'fa-solid fa-user-shield text-amber-400';
+        if (headerLabel) headerLabel.textContent = '後台管理登入';
+      }
+    }
+
+    function handleAdminFabClick() {
+      if (isAdminLoggedIn) {
+        openAdminAtTab(currentAdminTab);
+      } else {
+        const err = document.getElementById('admin-login-error');
+        const input = document.getElementById('admin-password-input');
+        if (err) err.classList.add('hidden');
+        if (input) input.value = '';
+        openModal('admin-login-modal');
+      }
+    }
+
+    function handleAdminLogin(event) {
+      event.preventDefault();
+      const input = document.getElementById('admin-password-input');
+      const err = document.getElementById('admin-login-error');
+      const entered = (input?.value || '').trim();
+      const expected = siteData.adminPassword || DEFAULT_ADMIN_PASS;
+      if (entered === expected) {
+        isAdminLoggedIn = true;
+        sessionStorage.setItem(STORAGE_AUTH_KEY, '1');
+        closeModal('admin-login-modal');
+        document.body.classList.add('admin-authenticated');
+        updateAdminFab();
+        openAdminAtTab(currentAdminTab);
+        showToast('已登入後台管理系統');
+      } else if (err) {
+        err.classList.remove('hidden');
+      }
+    }
+
+    function logoutAdmin() {
+      isAdminLoggedIn = false;
+      sessionStorage.removeItem(STORAGE_AUTH_KEY);
+      document.body.classList.remove('admin-authenticated');
+      closeModal('admin-panel-modal');
+      updateAdminFab();
+      showToast('已登出管理員後台');
+    }
+
+    function openAdminAtTab(tabName) {
+      if (!isAdminLoggedIn) {
+        handleAdminFabClick();
+        return;
+      }
+      currentAdminTab = tabName || 'brand';
+      openModal('admin-panel-modal');
+      switchAdminTab(currentAdminTab);
+    }
+
+    function openResetConfirm() {
+      openModal('reset-confirm-modal');
+    }
+
+    function confirmResetSiteData() {
+      const savedPass = siteData.adminPassword || DEFAULT_ADMIN_PASS;
+      siteData = createDefaultSiteData();
+      siteData.adminPassword = savedPass;
+      saveAllAdminChanges(false);
+      closeModal('reset-confirm-modal');
+      switchAdminTab(currentAdminTab);
+      showToast('已還原為預設網頁內容');
+    }
+
+    function openLightbox(src, caption) {
+      const img = document.getElementById('lightbox-img');
+      const cap = document.getElementById('lightbox-caption');
+      if (img) img.src = src;
+      if (cap) cap.textContent = caption || '';
+      openModal('lightbox-modal');
+    }
+
+    // =====================================================================
+    // PUBLIC SITE RENDERER (Complete Sections 1 - 9)
+    // =====================================================================
+    function renderPublicSite() {
+      const { brand, metricsSection, coursesSection, instructorSection, graduatesSection, testimonialsSection, images } = siteData;
+
+      // Theme & Typography
+      document.documentElement.style.setProperty('--primary-navy', brand.primaryColor || '#0F1E36');
+      document.documentElement.style.setProperty('--primary-navy-hover', shadeHex(brand.primaryColor || '#0F1E36', 18));
+      document.documentElement.style.setProperty('--accent-gold', brand.accentColor || '#C9A050');
+      document.documentElement.style.setProperty('--accent-gold-hover', shadeHex(brand.accentColor || '#C9A050', -14));
+      document.documentElement.style.setProperty('--font-scale', brand.fontScale || 1);
+      document.getElementById('doc-title').textContent = brand.pageTitle;
+
+      // Admin body class
+      document.body.classList.toggle('admin-authenticated', isAdminLoggedIn);
+      updateAdminFab();
+
+      // Header & Nav
+      document.getElementById('pub-logo').src = images.logo;
+      document.getElementById('pub-brand-name').textContent = brand.brandName;
+      document.getElementById('pub-brand-sub').textContent = brand.brandSub;
+      document.getElementById('pub-nav-cta').href = brand.navCtaUrl || '#booking';
+      document.getElementById('pub-nav-cta-label').textContent = brand.navCtaText;
+
+      const navList = document.getElementById('pub-nav-list');
+      const mobileMenu = document.getElementById('mobile-menu');
+      navList.innerHTML = brand.navItems.map(item =>
+        `<a href="${escapeAttr(item.href)}" class="hover:text-amber-600 transition whitespace-nowrap">${escapeHtml(item.label)}</a>`
+      ).join('');
+      mobileMenu.innerHTML = brand.navItems.map(item =>
+        `<a href="${escapeAttr(item.href)}" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg text-slate-700 hover:bg-slate-50 font-medium">${escapeHtml(item.label)}</a>`
+      ).join('');
+
+      // Hero
+      document.getElementById('pub-hero-badge').textContent = brand.heroBadge;
+      document.getElementById('pub-hero-title').innerHTML = brand.heroTitle;
+      document.getElementById('pub-hero-subtitle').textContent = brand.heroSubtitle;
+      document.getElementById('pub-hero-cta-primary').href = brand.primaryCtaUrl || '#booking';
+      document.getElementById('pub-hero-cta-primary-text').textContent = brand.primaryCtaText;
+      document.getElementById('pub-hero-cta-secondary').href = brand.secondaryCtaUrl || '#curriculum';
+      document.getElementById('pub-hero-cta-secondary-text').textContent = brand.secondaryCtaText;
+      document.getElementById('pub-hero-image').src = images.hero;
+      document.getElementById('pub-hero-card-title').textContent = brand.heroCardTitle;
+      document.getElementById('pub-hero-card-sub').textContent = brand.heroCardSub;
+
+      // Metrics
+      document.getElementById('pub-metrics-grid').innerHTML = metricsSection.metrics.map(m => `
+        <div class="bg-white/5 border border-white/10 backdrop-blur-sm rounded-2xl p-5 text-center hover:border-amber-400/40 transition">
+          <div class="font-serif-tc text-2xl sm:text-3xl font-bold text-gold">${escapeHtml(m.value)}</div>
+          <div class="text-xs sm:text-sm text-slate-300 mt-1">${escapeHtml(m.label)}</div>
+        </div>
+      `).join('');
+
+      // Philosophy & Comparison
+      document.getElementById('pub-phil-kicker').textContent = metricsSection.kicker;
+      document.getElementById('pub-phil-title').textContent = metricsSection.title;
+      document.getElementById('pub-phil-desc').textContent = metricsSection.desc;
+      document.getElementById('pub-comp-left-title').textContent = metricsSection.compLeftTitle;
+      document.getElementById('pub-comp-right-title').textContent = metricsSection.compRightTitle;
+
+      document.getElementById('pub-comp-left-list').innerHTML = metricsSection.compLeftPoints.map(pt => `
+        <li class="flex items-start gap-3">
+          <i class="fa-solid fa-circle-xmark text-rose-500 mt-1 flex-shrink-0"></i>
+          <span>${escapeHtml(pt)}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('pub-comp-right-list').innerHTML = metricsSection.compRightPoints.map(pt => `
+        <li class="flex items-start gap-3">
+          <i class="fa-solid fa-circle-check text-gold mt-1 flex-shrink-0"></i>
+          <span>${escapeHtml(pt)}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('pub-features-grid').innerHTML = metricsSection.features.map(f => `
+        <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200/80 hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-navy text-gold flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid ${escapeAttr(f.icon || 'fa-star')}"></i>
+          </div>
+          <h4 class="font-serif-tc font-bold text-lg text-navy">${escapeHtml(f.title)}</h4>
+          <p class="text-slate-600 text-sm mt-2 leading-relaxed">${escapeHtml(f.desc)}</p>
+        </div>
+      `).join('');
+
+      // Clinical Immersion
+      document.getElementById('pub-clinical-image').src = images.clinical;
+      document.getElementById('pub-clin-kicker').textContent = instructorSection.clinKicker;
+      document.getElementById('pub-clin-title').textContent = instructorSection.clinTitle;
+      document.getElementById('pub-clin-desc').textContent = instructorSection.clinDesc;
+      document.getElementById('pub-clin-pillars').innerHTML = instructorSection.pillars.map(p => `
+        <div class="flex gap-4 bg-white p-5 rounded-2xl shadow-sm border border-slate-200/70">
+          <div class="w-10 h-10 rounded-xl bg-navy text-gold font-serif-tc font-bold text-lg flex items-center justify-center flex-shrink-0">
+            ${escapeHtml(p.num)}
+          </div>
+          <div>
+            <h3 class="font-bold text-navy text-base sm:text-lg">${escapeHtml(p.title)}</h3>
+            <p class="text-slate-600 text-sm mt-1">${escapeHtml(p.desc)}</p>
+          </div>
+        </div>
+      `).join('');
+
+      // 250-Hour Diploma Curriculum & Modules
+      document.getElementById('pub-curr-kicker').textContent = coursesSection.kicker;
+      document.getElementById('pub-curr-title').textContent = coursesSection.title;
+      document.getElementById('pub-curr-desc').textContent = coursesSection.desc;
+      document.getElementById('pub-curr-overview-title').textContent = coursesSection.overviewTitle;
+      document.getElementById('pub-curr-overview-desc').textContent = coursesSection.overviewDesc;
+      document.getElementById('pub-curr-hours-info').textContent = coursesSection.hoursInfo;
+      document.getElementById('pub-curr-fee-info').textContent = coursesSection.feeInfo;
+
+      document.getElementById('pub-courses-grid').innerHTML = coursesSection.modules.map(mod => {
+        const isFeat = Boolean(mod.featured);
+        return `
+          <div class="${isFeat ? 'bg-navy text-white border-2 border-gold shadow-xl' : 'bg-slate-50 text-slate-800 border border-slate-200 shadow-sm'} rounded-2xl p-6 flex flex-col justify-between transition hover:-translate-y-0.5">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="${isFeat ? 'bg-gold text-slate-950' : 'bg-amber-100 text-amber-900'} text-[11px] font-bold px-2.5 py-1 rounded-full">${escapeHtml(mod.badge)}</span>
+                <span class="${isFeat ? 'text-amber-300' : 'text-navy'} text-xs font-bold">${escapeHtml(mod.hours)}</span>
+              </div>
+              <h3 class="font-serif-tc font-bold text-lg ${isFeat ? 'text-white' : 'text-navy'}">${escapeHtml(mod.title)}</h3>
+              <p class="${isFeat ? 'text-slate-300' : 'text-slate-600'} text-xs sm:text-sm mt-2 leading-relaxed">${escapeHtml(mod.desc)}</p>
+              <ul class="mt-4 space-y-2 text-xs sm:text-sm ${isFeat ? 'text-slate-200' : 'text-slate-700'}">
+                ${(mod.highlights || []).map(h => `
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-check ${isFeat ? 'text-gold' : 'text-amber-600'} mt-1 text-xs flex-shrink-0"></i>
+                    <span>${escapeHtml(h)}</span>
+                  </li>
+                `).join('')}
+              </ul>
+            </div>
+            <div class="mt-6 pt-4 border-t ${isFeat ? 'border-white/15' : 'border-slate-200'}">
+              <a href="#booking" class="${isFeat ? 'bg-gold hover:bg-gold-dark text-slate-950' : 'bg-navy bg-navy-hover text-white'} w-full py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 transition">
+                <span>查詢及預約試堂</span>
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+              </a>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Graduates & Handwritten Testimonials
+      document.getElementById('pub-grad-kicker').textContent = graduatesSection.kicker;
+      document.getElementById('pub-grad-title').textContent = graduatesSection.title;
+      document.getElementById('pub-grad-desc').textContent = graduatesSection.desc;
+
+      document.getElementById('pub-graduates-grid').innerHTML = graduatesSection.graduates.map((g, idx) => {
+        const imgSrc = images[g.imageKey] || images[`grad${(idx % 3) + 1}`] || images.hero;
+        return `
+          <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="aspect-[16/10] bg-slate-200 overflow-hidden">
+              <img src="${escapeAttr(imgSrc)}" alt="${escapeAttr(g.name)}" class="w-full h-full object-cover">
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <span class="self-start bg-amber-100 text-amber-900 text-xs font-bold px-3 py-1 rounded-full mb-3">${escapeHtml(g.badge)}</span>
+              <h3 class="font-serif-tc font-bold text-lg text-navy">${escapeHtml(g.name)}</h3>
+              <div class="text-xs text-amber-700 font-semibold mt-0.5">${escapeHtml(g.role)}</div>
+              <p class="text-slate-600 text-sm mt-3 leading-relaxed">${escapeHtml(g.summary)}</p>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('pub-testi-heading').textContent = testimonialsSection.heading;
+      document.getElementById('pub-testimonials-grid').innerHTML = testimonialsSection.items.map((t, idx) => {
+        const imgSrc = images[t.imageKey] || images[`testi${(idx % 3) + 1}`] || images.hero;
+        const fullText = t.fullLetter ? `${t.author}（${t.tag}）：${t.fullLetter}` : `${t.author}：${t.quote}`;
+        return `
+          <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div onclick="openLightbox('${escapeAttr(imgSrc)}', '${escapeAttr(fullText)}')" class="aspect-[16/10] rounded-xl overflow-hidden bg-slate-200 border border-slate-200 cursor-zoom-in mb-4 group relative">
+                <img src="${escapeAttr(imgSrc)}" alt="${escapeAttr(t.tag)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                <span class="absolute bottom-2 right-2 bg-slate-900/80 text-white text-[11px] px-2.5 py-1 rounded-lg">
+                  <i class="fa-solid fa-magnifying-glass-plus mr-1"></i>放大檢視
+                </span>
+              </div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-xs font-bold text-amber-800 bg-amber-100 px-2.5 py-0.5 rounded-full">${escapeHtml(t.tag)}</span>
+                <span class="text-xs font-bold text-navy">${escapeHtml(t.author)}</span>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed">${escapeHtml(t.quote)}</p>
+            </div>
+            ${t.fullLetter ? `<p class="text-xs text-slate-500 mt-3 pt-3 border-t border-slate-200 leading-relaxed">${escapeHtml(t.fullLetter)}</p>` : ''}
+          </div>
+        `;
+      }).join('');
+
+      // Instructor Section
+      document.getElementById('pub-instructor-photo').src = images.instructor;
+      document.getElementById('pub-instructor-name').textContent = instructorSection.name;
+      document.getElementById('pub-instructor-role').textContent = instructorSection.role;
+      document.getElementById('pub-instructor-bio').textContent = instructorSection.bio;
+      document.getElementById('pub-instructor-creds').innerHTML = (instructorSection.credentials || []).map(c => `
+        <div class="flex items-center gap-2.5 bg-white/5 border border-white/10 rounded-xl px-3.5 py-2.5">
+          <i class="fa-solid fa-award text-gold flex-shrink-0"></i>
+          <span>${escapeHtml(c)}</span>
+        </div>
+      `).join('');
+
+      // Contact & Footer
+      document.getElementById('pub-contact-heading').textContent = testimonialsSection.contactHeading;
+      document.getElementById('pub-contact-desc').textContent = testimonialsSection.contactDesc;
+      document.getElementById('pub-contact-address').textContent = testimonialsSection.address;
+      const emailLine = testimonialsSection.email ? ` ・ 電郵：${testimonialsSection.email}` : '';
+      document.getElementById('pub-contact-phone').textContent = `${testimonialsSection.phone}${emailLine}`;
+      document.getElementById('pub-contact-hours').textContent = testimonialsSection.hours;
+      document.getElementById('pub-whatsapp-link').href = testimonialsSection.whatsappUrl || 'https://wa.me/85293094093';
+      document.getElementById('pub-footer-copyright').textContent = testimonialsSection.footerCopyright;
+      document.getElementById('pub-footer-disclaimer').textContent = testimonialsSection.footerDisclaimer;
+    }
+
+    // =====================================================================
+    // PUBLIC BOOKING FORM SUBMISSION & STORAGE
+    // =====================================================================
+    function loadBookings() {
+      try {
+        const raw = localStorage.getItem(STORAGE_BOOKINGS_KEY);
+        return raw ? JSON.parse(raw) : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveBookings(list) {
+      localStorage.setItem(STORAGE_BOOKINGS_KEY, JSON.stringify(list));
+    }
+
+    function handleBookingSubmit(event) {
+      event.preventDefault();
+      const nameEl = document.getElementById('form-name');
+      const phoneEl = document.getElementById('form-phone');
+      const topicEl = document.getElementById('form-topic');
+      const msgEl = document.getElementById('form-message');
+
+      const record = {
+        id: 'bk-' + Date.now(),
+        createdAt: new Date().toLocaleString('zh-HK', { hour12: false }),
+        name: (nameEl?.value || '').trim(),
+        phone: (phoneEl?.value || '').trim(),
+        topic: topicEl?.value || '免費試堂',
+        message: (msgEl?.value || '').trim(),
+        status: '待聯絡'
+      };
+
+      const bookings = loadBookings();
+      bookings.unshift(record);
+      saveBookings(bookings);
+
+      event.target.reset();
+      showToast('已收到您的預約申請！學院顧問將盡快與您聯絡。');
+    }
+
+    // =====================================================================
+    // ADMIN BACKEND WORKSPACE (All 8 Tabs, Full CRUD, Reordering, Media & CSV)
+    // =====================================================================
+    function switchAdminTab(tabName) {
+      currentAdminTab = tabName;
+      document.querySelectorAll('.admin-tab-btn').forEach(btn => {
+        const active = btn.getAttribute('data-admin-tab') === tabName;
+        btn.className = `admin-tab-btn whitespace-nowrap text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2.5 transition ${
+          active ? 'bg-navy text-gold shadow' : 'text-slate-700 hover:bg-slate-200/70'
+        }`;
+      });
+
+      const ws = document.getElementById('admin-tab-workspace');
+      if (!ws) return;
+
+      const renderers = {
+        brand: renderBrandTab,
+        metrics: renderMetricsTab,
+        philosophy: renderPhilosophyTab,
+        courses: renderCoursesTab,
+        instructor: renderInstructorTab,
+        media: renderMediaTab,
+        contact: renderContactTab,
+        security: renderSecurityTab
+      };
+
+      ws.innerHTML = (renderers[tabName] || renderBrandTab)();
+    }
+
+    function moveArrayItem(arr, index, delta) {
+      const target = index + delta;
+      if (target < 0 || target >= arr.length) return;
+      const temp = arr[index];
+      arr[index] = arr[target];
+      arr[target] = temp;
+      saveAllAdminChanges(false);
+      switchAdminTab(currentAdminTab);
+    }
+
+    // TAB 1: Brand, Theme, Font Scale & Navigation
+    function renderBrandTab() {
+      const b = siteData.brand;
+      return `
+        <div class="space-y-6">
+          <div class="border-b border-slate-200 pb-3">
+            <h3 class="text-lg font-bold text-navy">品牌、色彩、字體大小與導覽列設定</h3>
+            <p class="text-xs text-slate-500 mt-0.5">修改後會即時更新全站標題、主色調、字體比例及頂部導覽連結。</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">瀏覽器分頁標題</label>
+              <input type="text" value="${escapeAttr(b.pageTitle)}" oninput="siteData.brand.pageTitle=this.value; saveAllAdminChanges(false);" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">學院名稱</label>
+              <input type="text" value="${escapeAttr(b.brandName)}" oninput="siteData.brand.brandName=this.value; saveAllAdminChanges(false);" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">英文副標題</label>
+              <input type="text" value="${escapeAttr(b.brandSub)}" oninput="siteData.brand.brandSub=this.value; saveAllAdminChanges(false);" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">認證徽章文字</label>
+              <input type="text" value="${escapeAttr(b.heroBadge)}" oninput="siteData.brand.heroBadge=this.value; saveAllAdminChanges(false);" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">主色調（深藍 Navy）</label>
+              <div class="flex items-center gap-2">
+                <input type="color" value="${escapeAttr(b.primaryColor || '#0F1E36')}" oninput="siteData.brand.primaryColor=this.value; saveAllAdminChanges(false);" class="h-10 w-14 rounded-lg border border-slate-300 cursor-pointer">
+                <input type="text" value="${escapeAttr(b.primaryColor || '#0F1E36')}" oninput="siteData.brand.primaryColor=this.value; saveAllAdminChanges(false);" class="flex-1 px-3 py-2 rounded-xl border border-slate-300 text-xs font-mono">
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">點綴色（金色 Gold）</label>
+              <div class="flex items-center gap-2">
+                <input type="color" value="${escapeAttr(b.accentColor || '#C9A050')}" oninput="siteData.brand.accentColor=this.value; saveAllAdminChanges(false);" class="h-10 w-14 rounded-lg border border-slate-300 cursor-pointer">
+                <input type="text" value="${escapeAttr(b.accentColor || '#C9A050')}" oninput="siteData.brand.accentColor=this.value; saveAllAdminChanges(false);" class="flex-1 px-3 py-2 rounded-xl border border-slate-300 text-xs font-mono">
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">基礎字體縮放比例 (${Number(b.fontScale || 1).toFixed(2)}x)</label>
+              <input type="range" min="0.88" max="1.18" step="0.02" value="${escapeAttr(b.fontScale || 1)}" oninput="siteData.brand.fontScale=parseFloat(this.value); saveAllAdminChanges(false); switchAdminTab('brand');" class="w-full accent-amber-500 mt-2.5">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">頂部右方 CTA 按鈕文字</label>
+              <input type="text" value="${escapeAttr(b.navCtaText)}" oninput="siteData.brand.navCtaText=this.value; saveAllAdminChanges(false);" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">頂部右方 CTA 連結</label>
+              <input type="text" value="${escapeAttr(b.navCtaUrl)}" oninput="siteData.brand.navCtaUrl=this.value; saveAllAdminChanges(false);" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">
+            </div>
+          </div>
+
+          <!-- Navigation Links CRUD + Reorder -->
+          <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
+            <div class="flex items-center justify-between">
+              <h4 class="font-bold text-sm text-navy">頂部導覽列項目（可新增、編輯、排序、刪除）</h4>
+              <button type="button" onclick="siteData.brand.navItems.push({id:'nav-'+Date.now(),label:'新分區',href:'#booking'}); saveAllAdminChanges(false); switchAdminTab('brand');" class="bg-navy text-white text-xs font-bold px-3 py-1.5 rounded-lg">
+                + 新增導覽連結
+              </button>
+            </div>
+            <div class="space-y-2">
+              ${b.navItems.map((item, idx) => `
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 bg-white p-2.5 rounded-xl border border-slate-200">
+                  <input type="text" value="${escapeAttr(item.label)}" placeholder="顯示名稱" oninput="siteData.brand.navItems[${idx}].label=this.value; saveAllAdminChanges(false);" class="sm:w-40 px-3 py-2 rounded-lg border border-slate-300 text-xs">
+                  <input type="text" value="${escapeAttr(item.href)}" placeholder="#section 或網址" oninput="siteData.brand.navItems[${idx}].href=this.value; saveAllAdminChanges(false);" class="flex-1 px-3 py-2 rounded-lg border border-slate-300 text-xs font-mono">
+                  <div class="flex items-center gap-1 justify-end">
+                    <button type="button" onclick="moveArrayItem(siteData.brand.navItems, ${idx}, -1)" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs" title="上移"><i class="fa-solid fa-arrow-up"></i></button>
+                    <button type="button" onclick="moveArrayItem(siteData.brand.navItems, ${idx}, 1)" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs" title="下移"><i class="fa-solid fa-arrow-down"></i></button>
+                    <button type="button" onclick="siteData.brand.navItems.splice(${idx}, 1); saveAllAdminChanges(false); switchAdminTab('brand');" class="px-2.5 py-1.5 rounded-lg bg-rose-100 text-rose-700 hover:bg-rose-200 text-xs" title="刪除"><i class="fa-solid fa-trash"></i></button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // TAB 2: Hero & Key Metrics
+    function renderMetricsTab() {
+      const b = siteData.brand;
+      const ms = siteData.metricsSection;
+      return `
+        <div class="space-y-6">
+          <div class="border-b border-slate-200 pb-3">
+            <h3 class="text-lg font-bold text-navy">首頁主視覺 (Hero) 與核心數據指標</h3>
+            <p class="text-xs text-slate-500 mt-0.5">可支援 HTML 高亮標籤（如 &lt;span class="text-gold"&gt;重點字&lt;/span&gt;），並自由增減數據卡片。</p>
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">主視覺大標題（支援 HTML）</label>
+              <input type="text" value="${escapeAttr(b.heroTitle)}" oninput="siteData.brand.heroTitle=this.value; saveAllAdminChanges(false);" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">主視覺副標題／課程重點說明</label>
+              <textarea rows="3" oninput="siteData.brand.heroSubtitle=this.value; saveAllAdminChanges(false);" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">${escapeHtml(b.heroSubtitle)}</textarea>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">主按鈕文字</label>
+                <input type="text" value="${escapeAttr(b.primaryCtaText)}" oninput="siteData.brand.primaryCtaText=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">主按鈕連結</label>
+                <input type="text" value="${escapeAttr(b.primaryCtaUrl)}" oninput="siteData.brand.primaryCtaUrl=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-mono">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">次按鈕文字</label>
+                <input type="text" value="${escapeAttr(b.secondaryCtaText)}" oninput="siteData.brand.secondaryCtaText=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">次按鈕連結</label>
+                <input type="text" value="${escapeAttr(b.secondaryCtaUrl)}" oninput="siteData.brand.secondaryCtaUrl=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-mono">
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">主圖浮動地標卡標題</label>
+                <input type="text" value="${escapeAttr(b.heroCardTitle)}" oninput="siteData.brand.heroCardTitle=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">主圖浮動地標卡副標</label>
+                <input type="text" value="${escapeAttr(b.heroCardSub)}" oninput="siteData.brand.heroCardSub=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs">
+              </div>
+            </div>
+          </div>
+
+          <!-- Metrics CRUD -->
+          <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
+            <div class="flex items-center justify-between">
+              <h4 class="font-bold text-sm text-navy">核心數據指標卡片</h4>
+              <button type="button" onclick="siteData.metricsSection.metrics.push({id:'m-'+Date.now(),value:'100%',label:'新數據指標'}); saveAllAdminChanges(false); switchAdminTab('metrics');" class="bg-navy text-white text-xs font-bold px-3 py-1.5 rounded-lg">
+                + 新增數據卡
+              </button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${ms.metrics.map((m, idx) => `
+                <div class="bg-white p-3.5 rounded-xl border border-slate-200 space-y-2">
+                  <div class="flex items-center justify-between">
+                    <span class="text-[11px] font-bold text-slate-400">指標 #${idx + 1}</span>
+                    <button type="button" onclick="siteData.metricsSection.metrics.splice(${idx}, 1); saveAllAdminChanges(false); switchAdminTab('metrics');" class="text-xs text-rose-600 hover:underline">刪除</button>
+                  </div>
+                  <input type="text" value="${escapeAttr(m.value)}" placeholder="數值（例如：2,000+）" oninput="siteData.metricsSection.metrics[${idx}].value=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-bold text-navy">
+                  <input type="text" value="${escapeAttr(m.label)}" placeholder="說明文字" oninput="siteData.metricsSection.metrics[${idx}].label=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs">
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // TAB 3: Philosophy, Comparison & Feature Cards
+    function renderPhilosophyTab() {
+      const ms = siteData.metricsSection;
+      return `
+        <div class="space-y-6">
+          <div class="border-b border-slate-200 pb-3">
+            <h3 class="text-lg font-bold text-navy">辦學理念、坊間對比與核心特色卡片</h3>
+            <p class="text-xs text-slate-500 mt-0.5">可編輯理念標題、痛點與優勢清單，以及增減特色卡片。</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">英文小標 Kicker</label>
+              <input type="text" value="${escapeAttr(ms.kicker)}" oninput="siteData.metricsSection.kicker=this.value; saveAllAdminChanges(false);" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">理念主標題</label>
+              <input type="text" value="${escapeAttr(ms.title)}" oninput="siteData.metricsSection.title=this.value; saveAllAdminChanges(false);" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">辦學理念說明／創辦人核心觀點</label>
+            <textarea rows="3" oninput="siteData.metricsSection.desc=this.value; saveAllAdminChanges(false);" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">${escapeHtml(ms.desc)}</textarea>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <label class="text-xs font-bold text-rose-700">左側標題（傳統困局）</label>
+                <button type="button" onclick="siteData.metricsSection.compLeftPoints.push('新困局要點'); saveAllAdminChanges(false); switchAdminTab('philosophy');" class="text-xs bg-rose-100 text-rose-700 px-2.5 py-1 rounded-lg font-bold">+ 加一點</button>
+              </div>
+              <input type="text" value="${escapeAttr(ms.compLeftTitle)}" oninput="siteData.metricsSection.compLeftTitle=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs font-bold bg-white">
+              ${ms.compLeftPoints.map((pt, i) => `
+                <div class="flex gap-1.5">
+                  <input type="text" value="${escapeAttr(pt)}" oninput="siteData.metricsSection.compLeftPoints[${i}]=this.value; saveAllAdminChanges(false);" class="flex-1 px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">
+                  <button type="button" onclick="siteData.metricsSection.compLeftPoints.splice(${i},1); saveAllAdminChanges(false); switchAdminTab('philosophy');" class="px-2 text-rose-600"><i class="fa-solid fa-trash"></i></button>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <label class="text-xs font-bold text-navy">右側標題（本院臨床實戰優勢）</label>
+                <button type="button" onclick="siteData.metricsSection.compRightPoints.push('新實戰優勢'); saveAllAdminChanges(false); switchAdminTab('philosophy');" class="text-xs bg-amber-100 text-amber-900 px-2.5 py-1 rounded-lg font-bold">+ 加一點</button>
+              </div>
+              <input type="text" value="${escapeAttr(ms.compRightTitle)}" oninput="siteData.metricsSection.compRightTitle=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs font-bold bg-white">
+              ${ms.compRightPoints.map((pt, i) => `
+                <div class="flex gap-1.5">
+                  <input type="text" value="${escapeAttr(pt)}" oninput="siteData.metricsSection.compRightPoints[${i}]=this.value; saveAllAdminChanges(false);" class="flex-1 px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">
+                  <button type="button" onclick="siteData.metricsSection.compRightPoints.splice(${i},1); saveAllAdminChanges(false); switchAdminTab('philosophy');" class="px-2 text-rose-600"><i class="fa-solid fa-trash"></i></button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Feature Cards CRUD -->
+          <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
+            <div class="flex items-center justify-between">
+              <h4 class="font-bold text-sm text-navy">核心特色卡片（FontAwesome 圖示名稱如 fa-award）</h4>
+              <button type="button" onclick="siteData.metricsSection.features.push({id:'f-'+Date.now(),icon:'fa-star',title:'新特色項目',desc:'請輸入特色說明內容'}); saveAllAdminChanges(false); switchAdminTab('philosophy');" class="bg-navy text-white text-xs font-bold px-3 py-1.5 rounded-lg">
+                + 新增特色卡
+              </button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              ${ms.features.map((f, idx) => `
+                <div class="bg-white p-3.5 rounded-xl border border-slate-200 space-y-2">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs font-bold text-navy"><i class="fa-solid ${escapeAttr(f.icon)} text-gold mr-1.5"></i>特色 #${idx + 1}</span>
+                    <button type="button" onclick="siteData.metricsSection.features.splice(${idx},1); saveAllAdminChanges(false); switchAdminTab('philosophy');" class="text-xs text-rose-600 hover:underline">刪除</button>
+                  </div>
+                  <div class="grid grid-cols-3 gap-2">
+                    <input type="text" value="${escapeAttr(f.icon)}" placeholder="fa-eye" oninput="siteData.metricsSection.features[${idx}].icon=this.value; saveAllAdminChanges(false);" class="px-2.5 py-2 rounded-lg border border-slate-300 text-xs font-mono">
+                    <input type="text" value="${escapeAttr(f.title)}" placeholder="特色標題" oninput="siteData.metricsSection.features[${idx}].title=this.value; saveAllAdminChanges(false);" class="col-span-2 px-2.5 py-2 rounded-lg border border-slate-300 text-xs font-bold">
+                  </div>
+                  <textarea rows="2" oninput="siteData.metricsSection.features[${idx}].desc=this.value; saveAllAdminChanges(false);" class="w-full px-2.5 py-2 rounded-lg border border-slate-300 text-xs">${escapeHtml(f.desc)}</textarea>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // TAB 4: 250-Hour Diploma & Modules CRUD + Reorder
+    function renderCoursesTab() {
+      const cs = siteData.coursesSection;
+      return `
+        <div class="space-y-6">
+          <div class="border-b border-slate-200 pb-3 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-lg font-bold text-navy">250 小時文憑課程總覽與單元管理</h3>
+              <p class="text-xs text-slate-500 mt-0.5">可編輯課程總覽、課時/學費資訊，以及新增、編輯、排序或刪除課程單元。</p>
+            </div>
+            <button type="button" onclick="siteData.coursesSection.modules.push({id:'mod-'+Date.now(),badge:'進階單元',title:'新課程單元名稱',hours:'40 小時',desc:'請輸入單元重點說明',highlights:['重點一','重點二'],featured:false}); saveAllAdminChanges(false); switchAdminTab('courses');" class="bg-navy text-white text-xs font-bold px-3.5 py-2 rounded-xl">
+              + 新增課程單元
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">課程專區標題</label>
+              <input type="text" value="${escapeAttr(cs.title)}" oninput="siteData.coursesSection.title=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm bg-white">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">課程總覽標題</label>
+              <input type="text" value="${escapeAttr(cs.overviewTitle)}" oninput="siteData.coursesSection.overviewTitle=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm bg-white">
+            </div>
+            <div class="md:col-span-2">
+              <label class="block text-xs font-bold text-slate-700 mb-1">課程總覽說明</label>
+              <textarea rows="2" oninput="siteData.coursesSection.overviewDesc=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">${escapeHtml(cs.overviewDesc)}</textarea>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">總課時及認證資訊</label>
+              <input type="text" value="${escapeAttr(cs.hoursInfo)}" oninput="siteData.coursesSection.hoursInfo=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">學費及支援安排摘要</label>
+              <input type="text" value="${escapeAttr(cs.feeInfo)}" oninput="siteData.coursesSection.feeInfo=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            ${cs.modules.map((mod, idx) => `
+              <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-bold text-navy bg-amber-100 px-2.5 py-1 rounded-full">單元 #${idx + 1}</span>
+                  <div class="flex items-center gap-2">
+                    <label class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 cursor-pointer">
+                      <input type="checkbox" ${mod.featured ? 'checked' : ''} onchange="siteData.coursesSection.modules[${idx}].featured=this.checked; saveAllAdminChanges(false);" class="accent-amber-500">
+                      深藍重點卡
+                    </label>
+                    <button type="button" onclick="moveArrayItem(siteData.coursesSection.modules, ${idx}, -1)" class="px-2 py-1 rounded bg-slate-100 text-xs"><i class="fa-solid fa-arrow-up"></i></button>
+                    <button type="button" onclick="moveArrayItem(siteData.coursesSection.modules, ${idx}, 1)" class="px-2 py-1 rounded bg-slate-100 text-xs"><i class="fa-solid fa-arrow-down"></i></button>
+                    <button type="button" onclick="siteData.coursesSection.modules.splice(${idx},1); saveAllAdminChanges(false); switchAdminTab('courses');" class="px-2.5 py-1 rounded bg-rose-100 text-rose-700 text-xs font-bold">刪除</button>
+                  </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                  <input type="text" value="${escapeAttr(mod.badge)}" placeholder="階段標籤" oninput="siteData.coursesSection.modules[${idx}].badge=this.value; saveAllAdminChanges(false);" class="px-3 py-2 rounded-lg border border-slate-300 text-xs">
+                  <input type="text" value="${escapeAttr(mod.title)}" placeholder="單元名稱" oninput="siteData.coursesSection.modules[${idx}].title=this.value; saveAllAdminChanges(false);" class="px-3 py-2 rounded-lg border border-slate-300 text-xs font-bold">
+                  <input type="text" value="${escapeAttr(mod.hours)}" placeholder="課時（例如：60 小時）" oninput="siteData.coursesSection.modules[${idx}].hours=this.value; saveAllAdminChanges(false);" class="px-3 py-2 rounded-lg border border-slate-300 text-xs font-bold text-amber-800">
+                </div>
+                <textarea rows="2" placeholder="單元簡介" oninput="siteData.coursesSection.modules[${idx}].desc=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs">${escapeHtml(mod.desc)}</textarea>
+                <div>
+                  <label class="block text-[11px] font-bold text-slate-600 mb-1">重點內容（每行一項）</label>
+                  <textarea rows="3" oninput="siteData.coursesSection.modules[${idx}].highlights=this.value.split('\\n').map(s=>s.trim()).filter(Boolean); saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs">${escapeHtml((mod.highlights || []).join('\n'))}</textarea>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // TAB 5: Instructor, Clinical Immersion Pillars, Graduates & Handwritten Testimonials
+    function renderInstructorTab() {
+      const ins = siteData.instructorSection;
+      const gs = siteData.graduatesSection;
+      const ts = siteData.testimonialsSection;
+
+      return `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-3">
+            <h3 class="text-lg font-bold text-navy">導師簡介、臨床觀摩要點、畢業生實績與親筆信見證</h3>
+            <p class="text-xs text-slate-500 mt-0.5">完整管理導師資歷、前診所後課室要點、畢業生案例及學員親筆感謝信。</p>
+          </div>
+
+          <!-- Instructor & Clinical Pillars -->
+          <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-4">
+            <h4 class="font-bold text-sm text-navy">一、導師資料與臨床觀摩設定</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">導師姓名及頭銜</label>
+                <input type="text" value="${escapeAttr(ins.name)}" oninput="siteData.instructorSection.name=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm bg-white">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">導師定位副標</label>
+                <input type="text" value="${escapeAttr(ins.role)}" oninput="siteData.instructorSection.role=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">導師背景與理念介紹</label>
+              <textarea rows="3" oninput="siteData.instructorSection.bio=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">${escapeHtml(ins.bio)}</textarea>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">導師資歷／認證徽章（每行一項）</label>
+              <textarea rows="3" oninput="siteData.instructorSection.credentials=this.value.split('\\n').map(s=>s.trim()).filter(Boolean); saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">${escapeHtml((ins.credentials || []).join('\n'))}</textarea>
+            </div>
+
+            <div class="pt-2 space-y-2">
+              <div class="flex items-center justify-between">
+                <label class="text-xs font-bold text-navy">「前診所・後課室」三大實戰要點</label>
+                <button type="button" onclick="siteData.instructorSection.pillars.push({id:'pil-'+Date.now(),num:'0'+(siteData.instructorSection.pillars.length+1),title:'新實戰要點',desc:'請輸入說明'}); saveAllAdminChanges(false); switchAdminTab('instructor');" class="bg-navy text-white text-xs font-bold px-2.5 py-1 rounded-lg">+ 新增要點</button>
+              </div>
+              ${ins.pillars.map((p, idx) => `
+                <div class="bg-white p-3 rounded-xl border border-slate-200 grid grid-cols-1 sm:grid-cols-12 gap-2 items-center">
+                  <input type="text" value="${escapeAttr(p.num)}" oninput="siteData.instructorSection.pillars[${idx}].num=this.value; saveAllAdminChanges(false);" class="sm:col-span-1 px-2 py-1.5 rounded border border-slate-300 text-xs font-bold text-center">
+                  <input type="text" value="${escapeAttr(p.title)}" oninput="siteData.instructorSection.pillars[${idx}].title=this.value; saveAllAdminChanges(false);" class="sm:col-span-4 px-2.5 py-1.5 rounded border border-slate-300 text-xs font-bold">
+                  <input type="text" value="${escapeAttr(p.desc)}" oninput="siteData.instructorSection.pillars[${idx}].desc=this.value; saveAllAdminChanges(false);" class="sm:col-span-6 px-2.5 py-1.5 rounded border border-slate-300 text-xs">
+                  <button type="button" onclick="siteData.instructorSection.pillars.splice(${idx},1); saveAllAdminChanges(false); switchAdminTab('instructor');" class="sm:col-span-1 text-rose-600 text-xs font-bold text-center">刪除</button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Graduates CRUD -->
+          <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
+            <div class="flex items-center justify-between">
+              <h4 class="font-bold text-sm text-navy">二、畢業生執業成就與實戰案例</h4>
+              <button type="button" onclick="siteData.graduatesSection.graduates.push({id:'grad-'+Date.now(),imageKey:'grad1',badge:'執業起步',name:'新畢業生案例',role:'臨床催眠治療師',summary:'請輸入畢業生執業或應用經歷'}); saveAllAdminChanges(false); switchAdminTab('instructor');" class="bg-navy text-white text-xs font-bold px-3 py-1.5 rounded-lg">+ 新增畢業生案例</button>
+            </div>
+            <div class="space-y-3">
+              ${gs.graduates.map((g, idx) => `
+                <div class="bg-white p-3.5 rounded-xl border border-slate-200 space-y-2">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs font-bold text-navy">案例 #${idx + 1}</span>
+                    <button type="button" onclick="siteData.graduatesSection.graduates.splice(${idx},1); saveAllAdminChanges(false); switchAdminTab('instructor');" class="text-xs text-rose-600 font-bold">刪除</button>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                    <input type="text" value="${escapeAttr(g.badge)}" placeholder="標籤" oninput="siteData.graduatesSection.graduates[${idx}].badge=this.value; saveAllAdminChanges(false);" class="px-2.5 py-2 rounded-lg border border-slate-300 text-xs">
+                    <input type="text" value="${escapeAttr(g.name)}" placeholder="姓名／稱呼" oninput="siteData.graduatesSection.graduates[${idx}].name=this.value; saveAllAdminChanges(false);" class="px-2.5 py-2 rounded-lg border border-slate-300 text-xs font-bold">
+                    <input type="text" value="${escapeAttr(g.role)}" placeholder="背景／角色" oninput="siteData.graduatesSection.graduates[${idx}].role=this.value; saveAllAdminChanges(false);" class="px-2.5 py-2 rounded-lg border border-slate-300 text-xs">
+                  </div>
+                  <textarea rows="2" oninput="siteData.graduatesSection.graduates[${idx}].summary=this.value; saveAllAdminChanges(false);" class="w-full px-2.5 py-2 rounded-lg border border-slate-300 text-xs">${escapeHtml(g.summary)}</textarea>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Handwritten Testimonials CRUD -->
+          <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
+            <div class="flex items-center justify-between">
+              <h4 class="font-bold text-sm text-navy">三、學員親筆感謝信與真實評價</h4>
+              <button type="button" onclick="siteData.testimonialsSection.items.push({id:'testi-'+Date.now(),imageKey:'testi1',author:'畢業學員',tag:'親筆感謝信',quote:'「請輸入重點引述」',fullLetter:'請輸入完整親筆信或評價內容'}); saveAllAdminChanges(false); switchAdminTab('instructor');" class="bg-navy text-white text-xs font-bold px-3 py-1.5 rounded-lg">+ 新增學員見證</button>
+            </div>
+            <div class="space-y-3">
+              ${ts.items.map((t, idx) => `
+                <div class="bg-white p-3.5 rounded-xl border border-slate-200 space-y-2">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs font-bold text-navy">見證 #${idx + 1}</span>
+                    <button type="button" onclick="siteData.testimonialsSection.items.splice(${idx},1); saveAllAdminChanges(false); switchAdminTab('instructor');" class="text-xs text-rose-600 font-bold">刪除</button>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <input type="text" value="${escapeAttr(t.tag)}" placeholder="標籤（如：親筆感謝信）" oninput="siteData.testimonialsSection.items[${idx}].tag=this.value; saveAllAdminChanges(false);" class="px-2.5 py-2 rounded-lg border border-slate-300 text-xs">
+                    <input type="text" value="${escapeAttr(t.author)}" placeholder="學員稱呼／屆別" oninput="siteData.testimonialsSection.items[${idx}].author=this.value; saveAllAdminChanges(false);" class="px-2.5 py-2 rounded-lg border border-slate-300 text-xs font-bold">
+                  </div>
+                  <input type="text" value="${escapeAttr(t.quote)}" placeholder="重點摘錄" oninput="siteData.testimonialsSection.items[${idx}].quote=this.value; saveAllAdminChanges(false);" class="w-full px-2.5 py-2 rounded-lg border border-slate-300 text-xs">
+                  <textarea rows="2" placeholder="完整親筆信／評價說明" oninput="siteData.testimonialsSection.items[${idx}].fullLetter=this.value; saveAllAdminChanges(false);" class="w-full px-2.5 py-2 rounded-lg border border-slate-300 text-xs">${escapeHtml(t.fullLetter || '')}</textarea>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // TAB 6: Media Library & One-Click Image Replacer (Canvas Compressed Upload + URL + Apply to Slot)
+    function renderMediaTab() {
+      const slotLabels = {
+        logo: '學院標誌 (Logo)',
+        hero: '首頁主視覺大圖 (Hero)',
+        clinical: '前診所・後課室相片',
+        instructor: '首席導師個人照',
+        grad1: '畢業生實績圖 #1',
+        grad2: '畢業生實績圖 #2',
+        grad3: '畢業生實績圖 #3',
+        testi1: '學員親筆感謝信圖 #1',
+        testi2: '學員回饋截圖 #2',
+        testi3: '學員回饋截圖 #3'
+      };
+
+      return `
+        <div class="space-y-6">
+          <div class="border-b border-slate-200 pb-3">
+            <h3 class="text-lg font-bold text-navy">圖片庫與一鍵替換系統</h3>
+            <p class="text-xs text-slate-500 mt-0.5">支援上傳本機相片（自動以 HTML5 Canvas 壓縮至合適尺寸，避免瀏覽器儲存爆滿）、貼上圖片網址，或將任何圖片一鍵套用至其他位置。</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${Object.keys(slotLabels).map(key => {
+              const currentSrc = siteData.images[key] || '';
+              return `
+                <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200 flex flex-col gap-3">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-bold text-sm text-navy">${escapeHtml(slotLabels[key])}</span>
+                    <span class="text-[11px] font-mono text-slate-400">${escapeHtml(key)}</span>
+                  </div>
+
+                  <div class="aspect-[16/10] rounded-xl overflow-hidden bg-slate-200 border border-slate-300">
+                    <img src="${escapeAttr(currentSrc)}" alt="${escapeAttr(slotLabels[key])}" class="w-full h-full object-cover">
+                  </div>
+
+                  <div class="flex flex-wrap items-center gap-2">
+                    <label class="bg-navy hover:bg-navy-hover text-white text-xs font-bold px-3 py-2 rounded-xl cursor-pointer inline-flex items-center gap-1.5">
+                      <i class="fa-solid fa-upload text-gold"></i> 上傳本機相片
+                      <input type="file" accept="image/*" class="hidden" onchange="handleCompressedImageUpload(event, '${key}')">
+                    </label>
+
+                    <select onchange="if(this.value){ applyImageToSlot('${key}', this.value); this.value=''; }" class="flex-1 min-w-[140px] px-2.5 py-2 rounded-xl border border-slate-300 text-xs bg-white">
+                      <option value="">一鍵套用至其他位置...</option>
+                      ${Object.keys(slotLabels).filter(k => k !== key).map(k => `<option value="${k}">套用至：${escapeHtml(slotLabels[k])}</option>`).join('')}
+                    </select>
+                  </div>
+
+                  <div>
+                    <label class="block text-[11px] font-semibold text-slate-500 mb-1">或直接輸入圖片網址 (URL)</label>
+                    <input type="text" value="${currentSrc.startsWith('data:') ? '' : escapeAttr(currentSrc)}" placeholder="貼上 https://... 圖片網址" onchange="if(this.value.trim()){ siteData.images['${key}']=this.value.trim(); saveAllAdminChanges(true); switchAdminTab('media'); }" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs font-mono bg-white">
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function handleCompressedImageUpload(event, slotKey) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        const img = new Image();
+        img.onload = function () {
+          const maxDim = slotKey === 'logo' || slotKey === 'instructor' ? 720 : 1080;
+          let { width, height } = img;
+          if (width > maxDim || height > maxDim) {
+            if (width >= height) {
+              height = Math.round((height * maxDim) / width);
+              width = maxDim;
+            } else {
+              width = Math.round((width * maxDim) / height);
+              height = maxDim;
+            }
+          }
+          const canvas = document.createElement('canvas');
+          canvas.width = width;
+          canvas.height = height;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0, width, height);
+          const compressed = canvas.toDataURL('image/jpeg', 0.82);
+          siteData.images[slotKey] = compressed;
+          saveAllAdminChanges(true);
+          switchAdminTab('media');
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function applyImageToSlot(sourceKey, targetKey) {
+      siteData.images[targetKey] = siteData.images[sourceKey];
+      saveAllAdminChanges(true);
+      switchAdminTab('media');
+    }
+
+    // TAB 7: Contact Info & Booking Inquiries (Mark Contacted, Delete, Export CSV)
+    function renderContactTab() {
+      const ts = siteData.testimonialsSection;
+      const bookings = loadBookings();
+
+      return `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-3">
+            <h3 class="text-lg font-bold text-navy">聯絡資料、頁尾聲明與試堂預約紀錄管理</h3>
+            <p class="text-xs text-slate-500 mt-0.5">更新中心地址、WhatsApp 連結、電郵與頁尾版權，並管理前台提交的預約查詢。</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">聯絡專區標題</label>
+              <input type="text" value="${escapeAttr(ts.contactHeading)}" oninput="siteData.testimonialsSection.contactHeading=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm bg-white">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">電話 / WhatsApp 顯示文字</label>
+              <input type="text" value="${escapeAttr(ts.phone)}" oninput="siteData.testimonialsSection.phone=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm bg-white">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">WhatsApp 連結（例如 https://wa.me/85293094093）</label>
+              <input type="text" value="${escapeAttr(ts.whatsappUrl)}" oninput="siteData.testimonialsSection.whatsappUrl=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs font-mono bg-white">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">聯絡電郵</label>
+              <input type="text" value="${escapeAttr(ts.email || '')}" oninput="siteData.testimonialsSection.email=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">
+            </div>
+            <div class="md:col-span-2">
+              <label class="block text-xs font-bold text-slate-700 mb-1">中心地址</label>
+              <input type="text" value="${escapeAttr(ts.address)}" oninput="siteData.testimonialsSection.address=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">
+            </div>
+            <div class="md:col-span-2">
+              <label class="block text-xs font-bold text-slate-700 mb-1">開放與預約時間</label>
+              <input type="text" value="${escapeAttr(ts.hours)}" oninput="siteData.testimonialsSection.hours=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">
+            </div>
+            <div class="md:col-span-2">
+              <label class="block text-xs font-bold text-slate-700 mb-1">頁尾版權文字</label>
+              <input type="text" value="${escapeAttr(ts.footerCopyright)}" oninput="siteData.testimonialsSection.footerCopyright=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">
+            </div>
+            <div class="md:col-span-2">
+              <label class="block text-xs font-bold text-slate-700 mb-1">頁尾免責聲明</label>
+              <textarea rows="2" oninput="siteData.testimonialsSection.footerDisclaimer=this.value; saveAllAdminChanges(false);" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">${escapeHtml(ts.footerDisclaimer)}</textarea>
+            </div>
+          </div>
+
+          <!-- Booking Inquiries Table -->
+          <div class="space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h4 class="font-bold text-sm text-navy">試堂及課程預約紀錄 (${bookings.length} 筆)</h4>
+              <button type="button" onclick="exportBookingsCSV()" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-3.5 py-2 rounded-xl flex items-center gap-1.5">
+                <i class="fa-solid fa-file-csv"></i> 匯出預約 CSV
+              </button>
+            </div>
+
+            ${bookings.length === 0 ? `
+              <div class="bg-slate-50 border border-dashed border-slate-300 rounded-2xl p-8 text-center text-slate-500 text-sm">
+                暫時未有預約紀錄。當訪客於前台填寫「免費試堂 (SIT 堂) 與課程諮詢登記」後，紀錄會顯示於此。
+              </div>
+            ` : `
+              <div class="overflow-x-auto border border-slate-200 rounded-2xl">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                  <thead class="bg-slate-100 text-slate-700">
+                    <tr>
+                      <th class="p-3">時間</th>
+                      <th class="p-3">姓名</th>
+                      <th class="p-3">電話 / WhatsApp</th>
+                      <th class="p-3">感興趣項目</th>
+                      <th class="p-3">備註</th>
+                      <th class="p-3">狀態</th>
+                      <th class="p-3 text-right">操作</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-200 bg-white">
+                    ${bookings.map((bk, i) => `
+                      <tr>
+                        <td class="p-3 text-xs text-slate-500 whitespace-nowrap">${escapeHtml(bk.createdAt)}</td>
+                        <td class="p-3 font-bold text-navy">${escapeHtml(bk.name)}</td>
+                        <td class="p-3 font-mono text-xs">${escapeHtml(bk.phone)}</td>
+                        <td class="p-3">${escapeHtml(bk.topic)}</td>
+                        <td class="p-3 text-slate-600 max-w-xs">${escapeHtml(bk.message || '-')}</td>
+                        <td class="p-3">
+                          <span class="px-2.5 py-1 rounded-full text-xs font-bold ${bk.status === '已聯絡' ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}">
+                            ${escapeHtml(bk.status)}
+                          </span>
+                        </td>
+                        <td class="p-3 text-right whitespace-nowrap space-x-1.5">
+                          <button type="button" onclick="toggleBookingStatus(${i})" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold text-navy">
+                            ${bk.status === '已聯絡' ? '標記待聯絡' : '標記已聯絡'}
+                          </button>
+                          <button type="button" onclick="deleteBooking(${i})" class="px-2.5 py-1 rounded-lg bg-rose-100 hover:bg-rose-200 text-xs font-bold text-rose-700">
+                            刪除
+                          </button>
+                        </td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+            `}
+          </div>
+        </div>
+      `;
+    }
+
+    function toggleBookingStatus(idx) {
+      const list = loadBookings();
+      if (!list[idx]) return;
+      list[idx].status = list[idx].status === '已聯絡' ? '待聯絡' : '已聯絡';
+      saveBookings(list);
+      switchAdminTab('contact');
+    }
+
+    function deleteBooking(idx) {
+      const list = loadBookings();
+      list.splice(idx, 1);
+      saveBookings(list);
+      switchAdminTab('contact');
+      showToast('已刪除預約紀錄');
+    }
+
+    function exportBookingsCSV() {
+      const list = loadBookings();
+      if (!list.length) {
+        showToast('目前沒有可匯出的預約紀錄');
+        return;
+      }
+      const headers = ['時間', '姓名', '電話/WhatsApp', '感興趣項目', '備註', '狀態'];
+      const rows = list.map(b => [b.createdAt, b.name, b.phone, b.topic, b.message || '', b.status]);
+      const csvContent = '\uFEFF' + [headers, ...rows]
+        .map(r => r.map(cell => `"${String(cell ?? '').replace(/"/g, '""')}"`).join(','))
+        .join('\n');
+      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `hypnosis-bookings-${new Date().toISOString().slice(0, 10)}.csv`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('已匯出預約紀錄 CSV');
+    }
+
+    // TAB 8: Admin Password Change + JSON Backup / Restore
+    function renderSecurityTab() {
+      return `
+        <div class="space-y-8 max-w-2xl">
+          <div class="border-b border-slate-200 pb-3">
+            <h3 class="text-lg font-bold text-navy">管理員密碼與 JSON 備份還原</h3>
+            <p class="text-xs text-slate-500 mt-0.5">更改登入密碼，或匯出／匯入 JSON 設定檔以作完整備份。</p>
+          </div>
+
+          <form onsubmit="handlePasswordChange(event)" class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+            <h4 class="font-bold text-sm text-navy">更改管理員密碼</h4>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">新密碼（至少 6 個字元）</label>
+              <input type="password" id="new-admin-pass" required minlength="6" placeholder="輸入新密碼" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">再次確認新密碼</label>
+              <input type="password" id="confirm-admin-pass" required minlength="6" placeholder="再次輸入新密碼" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+            </div>
+            <button type="submit" class="bg-navy bg-navy-hover text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow">
+              更新並儲存密碼
+            </button>
+          </form>
+
+          <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-3">
+            <h4 class="font-bold text-sm text-navy">JSON 資料備份與還原</h4>
+            <p class="text-xs text-slate-600">可將目前所有修改匯出成 JSON 備份檔，日後亦可隨時匯入還原。</p>
+            <div class="flex flex-wrap items-center gap-3">
+              <button type="button" onclick="exportBackupJSON()" class="bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl flex items-center gap-1.5">
+                <i class="fa-solid fa-download"></i> 匯出 JSON 備份
+              </button>
+              <label class="bg-white hover:bg-slate-100 text-navy border border-slate-300 text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl cursor-pointer inline-flex items-center gap-1.5">
+                <i class="fa-solid fa-upload"></i> 匯入 JSON 還原
+                <input type="file" accept=".json,application/json" class="hidden" onchange="importBackupJSON(event)">
+              </label>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function handlePasswordChange(event) {
+      event.preventDefault();
+      const p1 = document.getElementById('new-admin-pass')?.value || '';
+      const p2 = document.getElementById('confirm-admin-pass')?.value || '';
+      if (p1.length < 6) {
+        showToast('新密碼至少需要 6 個字元');
+        return;
+      }
+      if (p1 !== p2) {
+        showToast('兩次輸入的新密碼不一致');
+        return;
+      }
+      siteData.adminPassword = p1;
+      saveAllAdminChanges(true);
+      event.target.reset();
+    }
+
+    function exportBackupJSON() {
+      const jsonStr = JSON.stringify(siteData, null, 2);
+      const blob = new Blob([jsonStr], { type: 'application/json;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `hypnosis-cms-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('已匯出 JSON 備份檔');
+    }
+
+    function importBackupJSON(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          siteData = mergeDeep(createDefaultSiteData(), parsed);
+          saveAllAdminChanges(true);
+          switchAdminTab(currentAdminTab);
+        } catch (err) {
+          showToast('JSON 檔案格式無效，無法還原');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    // =====================================================================
+    // STANDALONE HTML EXPORT (Bakes current state into a clean single .html)
+    // =====================================================================
+    function exportStandaloneHTML() {
+      saveAllAdminChanges(false);
+      const clone = document.documentElement.cloneNode(true);
+
+      // Remove editor/admin modals and FAB from exported snapshot while keeping baked public content
+      ['admin-fab-wrap', 'admin-login-modal', 'admin-panel-modal', 'reset-confirm-modal', 'toast'].forEach(id => {
+        const el = clone.querySelector('#' + id);
+        if (el) el.remove();
+      });
+
+      // Embed current siteData as default in exported file so opening it anywhere shows edited state
+      const embeddedScript = `
+        <script>
+          window.__BAKED_SITE_DATA__ = ${JSON.stringify(siteData)};
+          (function(){
+            try {
+              localStorage.setItem('${STORAGE_SITE_KEY}', JSON.stringify(window.__BAKED_SITE_DATA__));
+            } catch(e) {}
+          })();
+        <\/script>
+      `;
+      const bodyClone = clone.querySelector('body');
+      if (bodyClone) {
+        bodyClone.insertAdjacentHTML('beforeend', embeddedScript);
+      }
+
+      const htmlString = '<!DOCTYPE html>\n' + clone.outerHTML;
+      const blob = new Blob([htmlString], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'hypnosis-academy-updated.html';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('已下載已修改嘅完整網頁 (.html)');
+    }
+
+    // Initial render on page load
+    renderPublicSite();
+  </script>
+</body>
+</html>
